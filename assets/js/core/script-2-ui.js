@@ -1816,6 +1816,8 @@ function renderHomePage()
     const npName = npInfo ? (l==='bn'?npInfo.nameBn:npInfo.nameEn) : (l==='bn'?'সময় পাওয়া যায়নি':'Times unavailable');
     const npTime = npInfo ? npTilde + npInfo.timeStr : '—';
     return `
+    <!-- v302: ①②③ merged into ONE hero panel (date + next prayer + bismillah/title) -->
+    <div class="h3-hero">
     <!-- ① Hijri banner -->
     ${renderHijriBannerV2(d,l)}
 
@@ -1885,6 +1887,8 @@ function renderHomePage()
         </dl>
     </section>
 
+    </div><!-- /.h3-hero -->
+
     <!-- v263: quick-access row (phones only, CSS-gated) -->
     ${hmxQuickAccess(d,l)}
     ${hmxNamesStrip(d,l)}
@@ -1933,18 +1937,16 @@ function renderHomePage()
                     <span style="width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,#c9a227,#b45309);display:flex;align-items:center;justify-content:center;font-size:.9rem;flex-shrink:0;box-shadow:0 4px 12px rgba(220,38,38,.35)" aria-hidden="true">🌙</span>
                     <h2 id="home-calendar-heading" class="section-title">${l==='bn'?'ইসলামিক ক্যালেন্ডার':'Islamic Calendar'}</h2>
                 </div>
-                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 reveal">
+                <div class="hmx-cal-card reveal">
                     ${[
                         {page:'muharram', icon:'⚔️', grad:'linear-gradient(135deg,#451a03,#92400e)', title:l==='bn'?'মুহাররম ও আশুরা':'Muharram & Ashura', desc:cdLabel},
                         {page:'shia-days',icon:'✨', grad:'linear-gradient(135deg,#064e3b,#047857)',  title:l==='bn'?'বিশেষ দিনসমূহ':'Special Days',      desc:l==='bn'?'ঈদে গাদির · মুবাহিলা · নিমে শাবান':'Ghadeer · Mubahila · Mid-Shaban'},
                         {page:'calendar', icon:'📅', grad:'linear-gradient(135deg,#022c22,#065f46)',  title:l==='bn'?'হিজরি ক্যালেন্ডার':'Hijri Calendar',  desc:l==='bn'?'ইমামদের তারিখ হাইলাইট সহ':'With Imam dates highlighted'},
                     ].map(c=>`
-                    <button data-action="changePage" data-param="${c.page}"
-                        class="text-left rounded-2xl transition-all focus:outline-none hover:scale-[1.02] hover:brightness-110"
-                        style="background:${c.grad};padding:1.3rem 1.3rem 1.6rem;box-shadow:0 6px 24px rgba(0,0,0,.22)">
-                        <div style="font-size:2rem;margin-bottom:.55rem" aria-hidden="true">${c.icon}</div>
-                        <h3 style="font-weight:800;font-size:.95rem;color:white;margin-bottom:.3rem">${c.title}</h3>
-                        <p style="font-size:.75rem;color:rgba(255,255,255,.78);line-height:1.5">${c.desc}</p>
+                    <button data-action="changePage" data-param="${c.page}" class="hmx-cal-row text-left">
+                        <span class="hmx-cal-chip" aria-hidden="true">${c.icon}</span>
+                        <span class="hmx-cal-txt"><b>${c.title}</b><small>${c.desc}</small></span>
+                        <svg class="hmx-cal-go" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 2l4 4-4 4"/></svg>
                     </button>`).join('')}
                 </div>
             </section>
@@ -1954,7 +1956,10 @@ function renderHomePage()
         <div class="home-sidebar-col">
 
             <!-- Prayer times -->
-            ${renderPrayerWidget()}
+            <details class="hmx-pw" ${(typeof window.matchMedia==='function'&&window.matchMedia('(min-width:1024px)').matches)?'open':''}>
+                <summary class="hmx-pw-sum"><span aria-hidden="true">🕌</span><span class="hmx-pw-t">${l==='bn'?'সব ওয়াক্ত, GPS ও রিমাইন্ডার':'All times, GPS & reminders'}</span><svg class="hmx-pw-chev" width="14" height="14" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary>
+                ${renderPrayerWidget()}
+            </details>
 
             <!-- Quiz of the day -->
             ${renderHomeQuizWidget(d,l)}
