@@ -7542,3 +7542,359 @@ footer.footer-luxury .hj-adj-btn[aria-pressed="true"] { background: linear-gradi
 footer.footer-luxury button[onclick*="triggerPWAInstall"] {
     background: rgba(230,195,106,.10) !important; color: #E6C36A !important; border: 1px solid rgba(230,195,106,.35) !important;
 }
+
+/* ============================================================================
+   v276 — FOOTER BLENDED INTO THE PAGE BACKGROUND (CSS only)
+   The footer no longer draws its own slab: background, top gold line, geo pattern, shimmer, mosque silhouette and divider strip are
+   removed so the footer is simply content sitting on the page background (Skyline Depth, v272/v273). All text, links, icons and
+   buttons are kept. Text/ornament colours follow the theme (light: indigo/slate; dark: the v275 light-on-dark colours stay).
+   A soft scrim at the very bottom keeps the install button, © line and admin link readable over the skyline.
+   Overrides the v274/v275 footer rules; markup, classes, IDs and data-actions untouched. Revert = delete this block.
+   ============================================================================ */
+footer.footer-luxury { background: transparent !important; box-shadow: none !important; }
+footer.footer-luxury::before { display: none !important; }
+footer.footer-luxury > div:not(.max-w-7xl) { display: none !important; }
+footer.footer-luxury h3::after { opacity: .6; }
+
+html:not([data-theme="dark"]) footer.footer-luxury h2 { color: #1E2A5A !important; }
+html:not([data-theme="dark"]) footer.footer-luxury h2 + p { color: #2F6F8F !important; }
+html:not([data-theme="dark"]) footer.footer-luxury p.leading-relaxed { color: #475569 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury h3 { color: #2B2F7A !important; }
+html:not([data-theme="dark"]) footer.footer-luxury h3 > span[aria-hidden="true"] { background: linear-gradient(90deg, #4D52B4, rgba(77,82,180,.15)) !important; }
+html:not([data-theme="dark"]) footer.footer-luxury h3::after { background: linear-gradient(90deg, rgba(77,82,180,.35), transparent); }
+html:not([data-theme="dark"]) footer.footer-luxury .grid.grid-cols-2 > button,
+html:not([data-theme="dark"]) footer.footer-luxury .grid.grid-cols-2 > a { color: #334155 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury .grid.grid-cols-2 > button:hover,
+html:not([data-theme="dark"]) footer.footer-luxury .grid.grid-cols-2 > a:hover { color: #4D52B4 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury .grid.grid-cols-2 > * svg { color: #4D52B4 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury .flex.gap-2.flex-wrap > a { background: rgba(255,255,255,.6) !important; border-color: rgba(77,82,180,.30) !important; color: #4D52B4 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury a[href^="mailto:"], html:not([data-theme="dark"]) footer.footer-luxury a[href^="tel:"] { color: #334155 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury a[href^="mailto:"] > span[aria-hidden="true"], html:not([data-theme="dark"]) footer.footer-luxury a[href^="tel:"] > span[aria-hidden="true"] { background: rgba(255,255,255,.6) !important; border-color: rgba(77,82,180,.30) !important; color: #4D52B4 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury .max-w-7xl > div:last-child::before { background: linear-gradient(90deg, transparent, rgba(77,82,180,.45) 50%, transparent); }
+html:not([data-theme="dark"]) footer.footer-luxury .max-w-7xl > div:last-child::after { background: #4D52B4; box-shadow: 0 0 10px rgba(77,82,180,.5); }
+html:not([data-theme="dark"]) footer.footer-luxury p.arabic-text { background: linear-gradient(135deg, #4D52B4, #2F78C4) !important; -webkit-background-clip: text !important; background-clip: text !important; filter: none; }
+html:not([data-theme="dark"]) footer.footer-luxury .hj-adj { background: rgba(255,255,255,.55); border-color: rgba(77,82,180,.22); --hj-fg: #334155; --hj-mute: #475569; }
+html:not([data-theme="dark"]) footer.footer-luxury .hj-adj-btn { border-color: rgba(77,82,180,.30); color: #334155; }
+html:not([data-theme="dark"]) footer.footer-luxury .hj-adj-btn[aria-pressed="true"] { color: #fff; }
+html:not([data-theme="dark"]) footer.footer-luxury button[onclick*="triggerPWAInstall"] { background: rgba(77,82,180,.10) !important; color: #3B3FA0 !important; border-color: rgba(77,82,180,.35) !important; }
+html:not([data-theme="dark"]) footer.footer-luxury p.text-xs, html:not([data-theme="dark"]) footer.footer-luxury button[data-action="showAdminLogin"] { color: #475569 !important; }
+html:not([data-theme="dark"]) footer.footer-luxury .hj-adj-label { color: #475569 !important; }
+
+footer.footer-luxury::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 260px; pointer-events: none; z-index: 1;
+    background: linear-gradient(180deg, transparent, rgba(6,20,16,.55) 55%, rgba(6,20,16,.7));
+}
+html:not([data-theme="dark"]) footer.footer-luxury::after {
+    background: linear-gradient(180deg, transparent, rgba(238,245,227,.6) 55%, rgba(238,245,227,.78));
+}
+
+/* ============================================================================
+   v277 — DARK MODE: deeper darkness + brighter text (additive; revert = delete this block)
+   Backgrounds go from #061410 to near-black ink; cards/surfaces follow. Text and muted text are
+   lifted so small grey copy no longer looks faint. Light mode untouched.
+   ============================================================================ */
+html[data-theme="dark"] {
+    --color-bg:#020807;
+    --color-surface:#08110e;
+    --color-card-bg:#0b1713;
+    --color-text:#ffffff;
+    --color-text-muted:#c9d2dc;
+    --color-border-subtle:rgba(255,255,255,.12);
+    --color-border:rgba(255,255,255,.2);
+}
+html[data-theme="dark"] body.islamic-pattern-bg {
+    background-color: #020807 !important;
+    background-image: var(--pks-star-dark), linear-gradient(180deg, #040c0a 0%, #020807 45%, #010504 100%) !important;
+}
+html[data-theme="dark"] .text-gray-900, html[data-theme="dark"] .text-gray-800 { color: #ffffff !important; }
+html[data-theme="dark"] .text-gray-700 { color: #eceff3 !important; }
+html[data-theme="dark"] .text-gray-600 { color: #cfd7e0 !important; }
+html[data-theme="dark"] .text-gray-500 { color: #b4bfcc !important; }
+html[data-theme="dark"] .text-gray-400 { color: #a3afbd !important; }
+
+/* v277 pass 2 — deeper surfaces and crisper text on the home page + cards (dark only) */
+html[data-theme="dark"] body { font-weight: 500; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+html[data-theme="dark"] .next-prayer-banner { background: linear-gradient(135deg, #02130e, #04261c 60%, #053324) !important; border-color: rgba(52,211,153,.28) !important; }
+html[data-theme="dark"] .hb-strip { background: linear-gradient(135deg, rgba(5,40,30,.85), rgba(2,14,11,.92)) !important; border-color: rgba(201,162,39,.28) !important; }
+html[data-theme="dark"] .feature-card-luxury, html[data-theme="dark"] .card-luxury, html[data-theme="dark"] .kc-card { background-color: #09130f; }
+html[data-theme="dark"] .home-layout-grid section, html[data-theme="dark"] .home-sidebar-col > * { --tw-bg-opacity: 1; }
+html[data-theme="dark"] .hmx-ps-i { color: #f1f5f9; }
+html[data-theme="dark"] .hmx-q-lb, html[data-theme="dark"] .hb-sub, html[data-theme="dark"] .hb-next { color: #e5e7eb; }
+html[data-theme="dark"] .home-subgroup-label { color: #c9d2dc !important; }
+html[data-theme="dark"] .hmx-ps-i.is-next, html[data-theme="dark"] .hmx-ps-i.is-next * { color: #052018 !important; }
+
+/* ============================================================================
+   v278 — page background: remove the small repeating star tile and the grain (both themes)
+   The soft colour glows/gradients stay. Revert = delete this block.
+   ============================================================================ */
+html:not([data-theme="dark"]) body.islamic-pattern-bg {
+    background-image: linear-gradient(180deg, #E4EFD8 0%, #EEF5E3 38%, #F5F9EF 100%) !important;
+    background-size: 100% 100% !important; background-repeat: no-repeat !important;
+}
+html[data-theme="dark"] body.islamic-pattern-bg {
+    background-image: linear-gradient(180deg, #040c0a 0%, #020807 45%, #010504 100%) !important;
+    background-size: 100% 100% !important; background-repeat: no-repeat !important;
+}
+body.islamic-pattern-bg::before {
+    background:
+        radial-gradient(60% 50% at 100% 0%, rgba(78,156,232,.22), transparent 70%),
+        radial-gradient(55% 45% at 0% 100%, rgba(112,214,197,.22), transparent 70%),
+        radial-gradient(40% 35% at 0% 0%, rgba(230,195,106,.12), transparent 70%) !important;
+    background-blend-mode: normal !important;
+}
+html[data-theme="dark"] body.islamic-pattern-bg::before {
+    background:
+        radial-gradient(60% 50% at 100% 0%, rgba(77,82,180,.38), transparent 70%),
+        radial-gradient(55% 45% at 0% 100%, rgba(112,214,197,.12), transparent 70%),
+        radial-gradient(40% 35% at 0% 0%, rgba(230,195,106,.09), transparent 70%) !important;
+    background-blend-mode: normal !important;
+}
+
+/* ============================================================================
+   v279 — DARK MODE: finish the text lift + fix white-on-fill chips (CSS only, dark-scoped, additive)
+   v277 lifted the muted-grey TOKEN and the .text-gray-* classes, but many elements carry the grey as an INLINE colour
+   (JS writes color:#9ca3af / #6b7280 when dark) or via older !important rules (bottom-nav labels, quiz category cards,
+   dzx tabs), so ~50 secondary texts stayed #9ca3af (≈5-6:1 on cards). They now use #c9d2dc like the token.
+   White text on SOLID #059669 / #1d9e75 / #dc2626 fills was only 3.4–3.8:1; those fills get a slightly deeper shade (≥4.5:1).
+   Fill selectors match the exact solid hex only (not alpha tints like #05966912). Inline-style selectors use the "i" flag
+   (some hexes are upper-case, e.g. #1D9E75). Light mode untouched. Revert = delete this block.
+   ============================================================================ */
+html[data-theme="dark"] [style*="color:#9ca3af" i], html[data-theme="dark"] [style*="color: #9ca3af" i],
+html[data-theme="dark"] [style*="color:#6b7280" i], html[data-theme="dark"] [style*="color: #6b7280" i] { color: #c9d2dc !important; }
+html[data-theme="dark"] .bnav-btn:not(.active) { color: #c9d2dc !important; }
+html[data-theme="dark"] .quiz-cat-card-label, html[data-theme="dark"] .quiz-cat-card-count { color: #c9d2dc !important; }
+html[data-theme="dark"] .text-xs[style*="color:#6b7280"], html[data-theme="dark"] .text-xs.mt-1[style*="#6b7280"] { color: #c9d2dc !important; }
+html[data-theme="dark"] .dzx-vt, html[data-theme="dark"] .dzx-tb-level { color: #c9d2dc; }
+html[data-theme="dark"] [style*="background:#059669;" i],
+html[data-theme="dark"] [style*="background:#059669 " i],
+html[data-theme="dark"] [style$="background:#059669" i],
+html[data-theme="dark"] [style*="background: #059669;" i],
+html[data-theme="dark"] [style*="background: #059669 " i],
+html[data-theme="dark"] [style$="background: #059669" i],
+html[data-theme="dark"] [style*="background:#1d9e75;" i],
+html[data-theme="dark"] [style*="background:#1d9e75 " i],
+html[data-theme="dark"] [style$="background:#1d9e75" i],
+html[data-theme="dark"] [style*="background: #1d9e75;" i],
+html[data-theme="dark"] [style*="background: #1d9e75 " i],
+html[data-theme="dark"] [style$="background: #1d9e75" i] { background: #047857 !important; }
+html[data-theme="dark"] [style*="background:#dc2626;" i],
+html[data-theme="dark"] [style*="background:#dc2626 " i],
+html[data-theme="dark"] [style$="background:#dc2626" i],
+html[data-theme="dark"] [style*="background: #dc2626;" i],
+html[data-theme="dark"] [style*="background: #dc2626 " i],
+html[data-theme="dark"] [style$="background: #dc2626" i] { background: #b91c1c !important; }
+html[data-theme="dark"] button[onclick*="imamCoverflowGoTo"][style*="color:#be185d"], html[data-theme="dark"] .imam-avatar-inner-wrap [style*="color:#be185d" i] { color: #fbcfe8 !important; }
+
+/* =============================================================================
+   v299 — PREMIUM "আজকের হাদিস" + "আজকের আয়াত" CARDS (home sidebar). CSS ONLY.
+   Markup and JS (script-2-ui.js) are untouched: every data-action / data-sc-act /
+   tts button keeps working. Selectors are anchored on #hadith-of-day-widget and
+   .ayah-widget and use !important only to beat the older Tailwind-class / theme
+   overrides above. Same deep-emerald + gold look in light and dark theme.
+   Mobile first: every button >= 44px tall.
+   ============================================================================= */
+html body #hadith-of-day-widget,
+html body .ayah-widget {
+    position: relative; overflow: hidden; isolation: isolate;
+    border: 1px solid rgba(230,199,122,.55) !important;
+    border-radius: 26px;
+    color: #F7F1DF;
+    background:
+        radial-gradient(130px 130px at 92% 4%, rgba(230,199,122,.30), rgba(230,199,122,0) 70%),
+        radial-gradient(160px 160px at 4% 100%, rgba(230,199,122,.14), rgba(230,199,122,0) 70%),
+        linear-gradient(160deg, #12503F 0%, #0A2F26 55%, #061B16 100%) !important;
+    box-shadow: 0 16px 36px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+html body #hadith-of-day-widget::before,
+html body .ayah-widget::before {
+    content: ""; position: absolute; top: 14px; right: 16px; left: auto; bottom: auto; width: 44px; height: 44px; z-index: -1;
+    border: 0; border-radius: 0; box-shadow: none; transform: none; filter: none; animation: none; background-color: transparent;
+    opacity: .22; pointer-events: none;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'><path d='M26 3a19 19 0 1 0 12 33a15 15 0 1 1 -12 -33z' fill='%23F3DC9A'/></svg>") no-repeat center / contain;
+}
+html body #hadith-of-day-widget::after,
+html body .ayah-widget::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0; top: auto; width: auto; height: 46px; z-index: -1;
+    border: 0; border-radius: 0; box-shadow: none; transform: none; filter: none; animation: none; background-color: transparent;
+    opacity: .09; pointer-events: none;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 120' preserveAspectRatio='none'><path d='M0 120V92h40V70l8-14 8 14v22h30V84c0-26 22-40 40-40s40 14 40 40v8h20V50l6-20 6 20v42h28V76c0-22 18-34 34-34s34 12 34 34v16h22V66l8-16 8 16v26h28V120z' fill='%23E6C77A'/></svg>") no-repeat bottom / 100% 100%;
+}
+
+/* heading row */
+html body #hadith-of-day-widget h3,
+html body .ayah-widget h3 { color: #E6C77A !important; letter-spacing: .04em; font-size: .95rem; }
+html body #hadith-of-day-widget h3 > span,
+html body .ayah-widget h3 > span {
+    background: linear-gradient(135deg, #F3DC9A, #C9A24B) !important; box-shadow: 0 4px 12px rgba(201,162,75,.35);
+}
+
+/* text panels: transparent, gold hairline ornament above the text */
+html body #hadith-of-day-widget .rounded-2xl,
+html body .ayah-widget .rounded-2xl {
+    background: transparent !important; padding-left: .25rem; padding-right: .25rem;
+}
+html body #hadith-of-day-widget .rounded-2xl::before,
+html body .ayah-widget .rounded-2xl::before {
+    content: ""; display: block; height: 1px; margin: 0 0 14px;
+    background: linear-gradient(90deg, rgba(230,199,122,0), rgba(230,199,122,.75), rgba(230,199,122,0));
+}
+html body #hadith-of-day-widget .rounded-2xl p.italic {
+    font-style: normal; font-size: 1.12rem !important; line-height: 1.75; color: #FBF6E6 !important;
+}
+html body #hadith-of-day-widget .rounded-2xl p.italic + p,
+html body .ayah-widget > p.text-xs.font-bold[style][style][style],
+html body .ayah-widget > .font-bold[style][style][style] { color: #E6C77A !important; font-weight: 700; font-size: .85rem !important; }
+html body #hadith-of-day-widget [style*="color:#047857"],
+html body #hadith-of-day-widget [style*="color:#fbbf24"] { color: #E6C77A !important; }
+html body .ayah-widget p.arabic-text { color: #F3DC9A !important; font-size: 1.65rem !important; line-height: 2.05 !important; text-shadow: 0 1px 12px rgba(230,199,122,.25); }
+html body .ayah-widget .rounded-2xl p.text-xs { color: #E9E3CF !important; font-size: .95rem !important; line-height: 1.7; font-style: normal; }
+html body .ayah-widget .tts-play-btn {
+    min-height: 44px; min-width: 44px; justify-content: center;
+    color: #F3E3B5 !important; border-color: rgba(230,199,122,.55) !important; background: rgba(230,199,122,.12) !important;
+}
+
+/* button rows: wrap instead of squashing labels */
+html body #hadith-of-day-widget > .flex.items-center.justify-between,
+html body .ayah-widget > .flex.items-center.justify-between { flex-wrap: wrap; row-gap: .5rem; }
+html body #hadith-of-day-widget .flex.gap-1,
+html body .ayah-widget .flex.gap-1 { gap: .5rem; }
+
+/* buttons */
+html body #hadith-of-day-widget button,
+html body .ayah-widget button:where(:not(.tts-play-btn):not([data-action^="openAyah"])) {
+    min-height: 44px; font-size: .9rem !important; font-weight: 600; border-radius: 999px !important;
+    padding-left: .85rem !important; padding-right: .85rem !important; white-space: nowrap;
+    color: #F3E3B5 !important; background: rgba(255,255,255,.06) !important;
+    border: 1px solid rgba(230,199,122,.38) !important; box-shadow: none;
+    transition: transform .15s ease, background .15s ease;
+    -webkit-tap-highlight-color: transparent;
+}
+html body #hadith-of-day-widget button:hover,
+html body .ayah-widget button:where(:not(.tts-play-btn)):hover { background: rgba(255,255,255,.12) !important; }
+html body #hadith-of-day-widget button:active,
+html body .ayah-widget button:active { transform: scale(.96); }
+html body #hadith-of-day-widget button:focus-visible,
+html body .ayah-widget button:focus-visible { outline: 2px solid #F3E3B5; outline-offset: 2px; }
+/* primary: share */
+html body #hadith-of-day-widget button[data-action="shareHadith"],
+html body .ayah-widget button[data-action="shareAyah"] {
+    color: #1F1704 !important; font-weight: 700;
+    background: linear-gradient(135deg, #F3DC9A, #C9A24B) !important; border: 0 !important;
+    box-shadow: 0 6px 16px rgba(201,162,75,.30);
+}
+html body #hadith-of-day-widget button[data-action="shareHadith"]:hover,
+html body .ayah-widget button[data-action="shareAyah"]:hover { background: linear-gradient(135deg, #F8E5AE, #D4AE58) !important; }
+/* admin edit chip keeps its own look but stays readable */
+html body #hadith-of-day-widget [data-action="openHadithEditor"],
+html body .ayah-widget [data-action="openAyahEditor"] { min-height: 32px; background: rgba(255,255,255,.12) !important; color: #F3E3B5 !important; border-radius: 999px; }
+@media (max-width: 360px) {
+    html body #hadith-of-day-widget .rounded-2xl p.italic { font-size: 1rem !important; }
+    html body .ayah-widget p.arabic-text { font-size: 1.4rem !important; }
+    html body #hadith-of-day-widget button, html body .ayah-widget button:not(.tts-play-btn) { padding-left: .75rem !important; padding-right: .75rem !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html body #hadith-of-day-widget button, html body .ayah-widget button { transition: none; }
+}
+/* ===== end v299 ===== */
+
+/* ===== v300: HOME — one colour language (green + gold + ivory). CSS + calendar markup only. ===== */
+:root { --h3-gold: linear-gradient(135deg,#f3dc8a 0%,#c9a227 45%,#8f6f12 100%); --h3-hair: rgba(184,146,31,.38); --h3-ivory: #f6f1e2; --h3-chip: linear-gradient(145deg,#fbf0c9,#ecd68a); }
+html:not([data-theme="dark"]) body { background-color: var(--h3-ivory) !important; }
+
+/* section headings: gold diamond + fading rule, solid ink (no green→brown text gradient) */
+html body .section-heading { gap: 10px; }
+html body .section-heading::after { background: linear-gradient(90deg, var(--h3-hair), transparent) !important; }
+html body .section-title { background: none !important; -webkit-text-fill-color: currentColor !important; color: #14261d; font-weight: 800; }
+html[data-theme="dark"] body .section-title { color: #f3ecd2; }
+html body .section-heading > span:first-child { background: var(--h3-gold) !important; border-radius: 3px !important; transform: rotate(45deg); width: 12px !important; height: 12px !important; box-shadow: 0 0 0 4px rgba(201,162,39,.16) !important; font-size: 0 !important; }
+
+/* next-prayer banner */
+html body .next-prayer-banner { background: linear-gradient(165deg,#14624b 0%,#0f4a3a 50%,#082d22 100%); border: 1px solid rgba(232,207,122,.5); box-shadow: 0 14px 30px rgba(8,45,34,.3), inset 0 1px 0 rgba(255,255,255,.12); border-radius: 26px; }
+
+/* feature cards: no coloured top bar, ivory surface, gold chip icons */
+html body .feature-card-luxury::before { display: none !important; }
+html body .feature-card-luxury { border: 1px solid var(--h3-hair) !important; border-radius: 20px; box-shadow: 0 1px 0 rgba(255,255,255,.7) inset, 0 2px 4px rgba(15,74,58,.06), 0 12px 24px -8px rgba(15,74,58,.18) !important; }
+html:not([data-theme="dark"]) body .feature-card-luxury { background: linear-gradient(180deg,#fffdf6,#faf3da) !important; }
+html body .feature-icon-wrap { background: var(--h3-chip) !important; border: 1px solid rgba(143,111,18,.45) !important; border-radius: 15px; box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 3px 8px rgba(184,146,31,.28); }
+html body .feature-card-link, html body .feature-card-badge { background: rgba(201,162,39,.14) !important; color: #8f6f12 !important; border-color: var(--h3-hair) !important; }
+html[data-theme="dark"] body .feature-card-link, html[data-theme="dark"] body .feature-card-badge { color: #e8cf7a !important; }
+html body .feature-card-luxury:hover .feature-card-link { background: var(--h3-gold) !important; color: #17281f !important; }
+html body .home-subgroup-label { opacity: .8; }
+
+/* sidebar / widget cards share the same hairline + shadow scale */
+html body .home-sidebar-col .card-luxury { border: 1px solid var(--h3-hair) !important; border-radius: 20px; }
+
+/* calendar: three cards → one card, three rows */
+.hmx-cal-card { background: linear-gradient(180deg,#fffdf6,#faf3da); border: 1px solid var(--h3-hair); border-radius: 20px; padding: 4px 12px; box-shadow: 0 2px 4px rgba(15,74,58,.06), 0 12px 24px -8px rgba(15,74,58,.18); }
+html[data-theme="dark"] .hmx-cal-card { background: linear-gradient(180deg,#16302a,#112720); box-shadow: 0 12px 24px -8px rgba(0,0,0,.5); }
+.hmx-cal-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 8px 6px; background: none; border: 0; border-bottom: 1px solid var(--h3-hair); cursor: pointer; color: inherit; font: inherit; }
+.hmx-cal-row:last-child { border-bottom: 0; }
+.hmx-cal-chip { flex: none; width: 38px; height: 38px; display: grid; place-items: center; font-size: 1.1rem; border-radius: 13px; background: var(--h3-chip); border: 1px solid rgba(143,111,18,.45); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 3px 8px rgba(184,146,31,.28); }
+.hmx-cal-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.hmx-cal-txt b { font-size: .92rem; font-weight: 800; color: #14261d; }
+.hmx-cal-txt small { font-size: .76rem; color: #5d6b63; line-height: 1.4; }
+html[data-theme="dark"] .hmx-cal-txt b { color: #f3ecd2; }
+html[data-theme="dark"] .hmx-cal-txt small { color: #9db0a6; }
+.hmx-cal-go { flex: none; color: #8f6f12; }
+.hmx-cal-row:hover .hmx-cal-go { transform: translateX(2px); }
+.hmx-cal-row:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; border-radius: 12px; }
+@media (prefers-reduced-motion: reduce) { .hmx-cal-go { transition: none; } .hmx-cal-row:hover .hmx-cal-go { transform: none; } }
+/* ===== end v300 ===== */
+
+/* ===== v301: HOME — prayer times in one place. The top banner (countdown + five times) is the single primary spot; the full widget (all times, GPS, reminders) folds into a closed panel on phones and stays open in the desktop sidebar. ===== */
+.hmx-pw { display: block; }
+.hmx-pw-sum { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 8px 16px; cursor: pointer; list-style: none; border-radius: 20px; font-weight: 800; font-size: .92rem; color: #14261d; background: linear-gradient(180deg,#fffdf6,#faf3da); border: 1px solid rgba(184,146,31,.38); box-shadow: 0 2px 4px rgba(15,74,58,.06), 0 12px 24px -8px rgba(15,74,58,.18); }
+.hmx-pw-sum::-webkit-details-marker { display: none; }
+.hmx-pw-t { flex: 1; min-width: 0; }
+.hmx-pw-chev { flex: none; color: #8f6f12; transition: transform .2s; }
+.hmx-pw[open] > .hmx-pw-sum { margin-bottom: 1rem; }
+.hmx-pw[open] .hmx-pw-chev { transform: rotate(180deg); }
+.hmx-pw-sum:focus-visible { outline: 3px solid #c9a227; outline-offset: 2px; }
+html[data-theme="dark"] .hmx-pw-sum { color: #f3ecd2; background: linear-gradient(180deg,#16302a,#112720); box-shadow: 0 12px 24px -8px rgba(0,0,0,.5); }
+@media (min-width: 1024px) { .hmx-pw-sum { display: none; } .hmx-pw[open] > .hmx-pw-sum { margin: 0; } }
+@media (prefers-reduced-motion: reduce) { .hmx-pw-chev { transition: none; } }
+/* ===== end v301 ===== */
+
+/* ===== v302: HOME — ONE hero (date + next prayer + bismillah/title) on phone and desktop. IDs/classes inside are untouched, so the prayer countdown timers keep working. ===== */
+html body .h3-hero { position: relative; overflow: hidden; display: grid; gap: 14px; grid-template-columns: minmax(0,1fr); grid-template-areas: "t" "d" "n" "s"; margin: 0 auto 1.5rem; max-width: 67.5rem; padding: 22px 16px 18px; border-radius: 28px; color: #f7f1da; border: 1px solid rgba(232,207,122,.5); background: linear-gradient(165deg,#14624b 0%,#0f4a3a 48%,#082d22 100%); box-shadow: 0 18px 40px rgba(8,45,34,.32); }
+html body .h3-hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 92% -15%, rgba(232,207,122,.34), transparent 52%), radial-gradient(circle at 0 110%, rgba(0,0,0,.35), transparent 55%); }
+html body .h3-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .12; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56' fill='none' stroke='%23e8cf7a' stroke-width='.8'%3E%3Cpath d='M28 4l6.5 15.5L50 26l-15.5 6.5L28 48l-6.5-15.5L6 26l15.5-6.5z'/%3E%3Cpath d='M28 12l4 10 10 4-10 4-4 10-4-10-10-4 10-4z'/%3E%3C/svg%3E"); -webkit-mask-image: linear-gradient(180deg,#000,transparent 85%); mask-image: linear-gradient(180deg,#000,transparent 85%); }
+html body .h3-hero > * { position: relative; z-index: 1; }
+/* the three old blocks: strip their own boxes */
+html body .h3-hero > .hmx-hb { grid-area: d; max-width: none !important; margin: 0 !important; padding: 0 !important; }
+html body .h3-hero > #next-prayer-home { grid-area: n; max-width: none !important; margin: 0 !important; }
+html body .h3-hero > .pkh.hmx-hero { display: contents; }
+html body .h3-hero .pkh-eye, html body .h3-hero .pkh-calli, html body .h3-hero .pkh.hmx-hero .pkh-tag, html body .h3-hero .pkh.hmx-hero .hero-arabic-sub.pkh-sub { display: none !important; }
+html body .h3-hero .pkh-body { grid-area: t; max-width: none; text-align: center; }
+html body .h3-hero .pkh .pkh-bismillah, html body .h3-hero .pkh-bismillah { text-align: center !important; direction: rtl !important; margin: 0 0 .25rem !important; font-size: 1.35rem !important; background: linear-gradient(135deg,#f3dc8a,#c9a227 55%,#8f6f12); -webkit-background-clip: text; background-clip: text; color: transparent !important; text-shadow: none; }
+html body .h3-hero .pkh .pkh-title, html body .h3-hero .pkh.hmx-hero .pkh-title { color: #f7f1da !important; font-size: 1.7rem !important; margin: 0 !important; text-align: center; }
+html body .h3-hero .pkh.hmx-hero .hero-stats-row.pkh-stats { grid-area: s; display: none !important; }
+/* date strip → quiet chips */
+html body .h3-hero .hb-strip { background: rgba(255,255,255,.07) !important; border: 1px solid rgba(232,207,122,.4) !important; border-radius: 18px; }
+html body .h3-hero .hb-main, html body .h3-hero .hb-main * { color: #e8cf7a !important; }
+html body .h3-hero .hb-sub, html body .h3-hero .hb-sub *, html body .h3-hero .hb-next, html body .h3-hero .hb-next * { color: rgba(247,241,218,.88) !important; }
+html body .h3-hero .hb-strip--wide { max-width: none; flex: 1 1 100%; }
+html body .h3-hero .hmx-hb .hb-strip--wide .hb-next { border-left-color: rgba(232,207,122,.3) !important; }
+html body .h3-hero .event-banner { background: rgba(255,255,255,.08) !important; border-color: rgba(232,207,122,.4) !important; color: #e8cf7a !important; }
+/* next prayer → glass card */
+html body .h3-hero .next-prayer-banner { background: linear-gradient(180deg,rgba(255,255,255,.15),rgba(255,255,255,.04)); border: 1px solid rgba(232,207,122,.5); border-radius: 22px; box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 10px 24px rgba(0,0,0,.25); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+html body .h3-hero .next-prayer-banner .next-prayer-time { background: linear-gradient(135deg,#f3dc8a,#c9a227 55%,#8f6f12) !important; -webkit-background-clip: text !important; background-clip: text !important; -webkit-text-fill-color: transparent; }
+html body .h3-hero .next-prayer-banner p[style*="rgba(52,211,153"] { color: rgba(247,241,218,.8) !important; }
+html body .h3-hero .hmx-ps-i { color: rgba(247,241,218,.9); }
+html body .h3-hero .hmx-ps-i.is-next, html body .h3-hero .hmx-ps-i.is-next * { background: linear-gradient(135deg,#f3dc8a,#c9a227 55%,#8f6f12) !important; color: #14261d !important; box-shadow: 0 4px 12px rgba(201,162,39,.45) !important; }
+html body .h3-hero .hmx-ps-i.is-next * { background: none !important; box-shadow: none !important; }
+html body .h3-hero .hmx-ps-bar i { background: #e8cf7a; }
+/* desktop: two columns, stats row back as a quiet footer */
+@media (min-width: 64rem) {
+  html body .h3-hero { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); grid-template-areas: "t n" "d n" "s s"; column-gap: 32px; align-items: center; padding: 32px 36px 24px; }
+  html body .h3-hero .pkh-body { text-align: left; }
+  html body .h3-hero .pkh .pkh-bismillah, html body .h3-hero .pkh-bismillah { text-align: left !important; font-size: 1.7rem !important; }
+  html body .h3-hero .pkh .pkh-title, html body .h3-hero .pkh.hmx-hero .pkh-title { font-size: 2.4rem !important; text-align: left; }
+  html body .h3-hero .pkh.hmx-hero .hero-stats-row.pkh-stats { background: none !important; display: flex !important; margin: 6px 0 0 !important; padding: 14px 0 0 !important; border-top: 1px solid rgba(232,207,122,.3) !important; }
+  html body .h3-hero .pkh .pkh-stat + .pkh-stat { border-left-color: rgba(232,207,122,.22) !important; }
+  html body .h3-hero .pkh .hero-stat-num { color: #e8cf7a; }
+  html body .h3-hero .pkh .hero-stat-label { color: rgba(247,241,218,.78); }
+}
+@media (min-width: 40rem) and (max-width: 63.99rem) { html body .h3-hero { padding: 26px 24px 20px; } html body .h3-hero .pkh .pkh-title, html body .h3-hero .pkh.hmx-hero .pkh-title { font-size: 2rem !important; } }
+@media (prefers-reduced-motion: reduce) { html body .h3-hero .hmx-ps-bar i { transition: none; } }
+/* ===== end v302 ===== */
