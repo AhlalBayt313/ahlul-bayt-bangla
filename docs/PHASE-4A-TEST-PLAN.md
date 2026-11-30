@@ -23,15 +23,13 @@ testing or debugging):
 8. `assets/js/core/script-1-core.js`
 9. `assets/js/core/script-2-ui.js`
 10. `assets/js/core/script-3-pages.js`
-11. `assets/js/core/quiz-plus.js` (v121 — quiz XP/levels/badges, streak, mistake bank, flashcards)
-12. `assets/js/core/prayer-reminders.js` (v122 — prayer reminders, SW notifications, .ics export, `prayer` page)
-13. `assets/js/core/data-backup.js` (v123 — backup & restore page)
-14. `assets/js/core/search-engine.js` (takes over `performSearch`/`searchKnowledgeCenter`)
-15. `assets/js/core/world-map.js`
-16. `assets/js/core/editor-modal.js`
-17. `assets/js/core/khums-zakat.js` (v120 — Khums & Zakat calculator page)
-18. `assets/js/core/script-4-boot.js`
-19. `assets/js/core/phase4-animations.js`
+11. `assets/js/core/prayer-reminders.js` (v122 — prayer reminders, SW notifications, .ics export, `prayer` page)
+12. `assets/js/core/data-backup.js` (v123 — backup & restore page)
+13. `assets/js/core/search-engine.js` (takes over `performSearch`/`searchKnowledgeCenter`)
+14. `assets/js/core/script-4-boot.js`
+15. `assets/js/core/phase4-animations.js`
+
+(v229: `quiz-plus.js`, `world-map.js`, `editor-modal.js`, `khums-zakat.js` and `arabic-corner.js` are no longer `<script>` tags — `lazy-loader.js` loads them on demand; see `docs/v229-CHANGES-bn.md`. `lazy-loader.js` loads before `script-4-boot.js`.)
 
 Important: the app has **no URL/hash routing and no `popstate` handling**
 anywhere. All navigation is via `state.currentPage` / `state.previousPage`
