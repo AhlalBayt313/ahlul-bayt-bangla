@@ -3388,5 +3388,2375 @@
     "explanationEn": "According to widely narrated accounts, the Prophet (SA) removed 360 idols from the Kaaba at the Conquest of Mecca.",
     "sourceBn": "",
     "sourceEn": ""
+  },
+  {
+    "id": "q114",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "নাজাসাত (নাপাক বস্তু) মোট কত প্রকার?",
+    "qEn": "How many kinds of najasat are there in total?",
+    "options": [
+      {
+        "bn": "৫ প্রকার",
+        "en": "5"
+      },
+      {
+        "bn": "৭ প্রকার",
+        "en": "7"
+      },
+      {
+        "bn": "১০ প্রকার",
+        "en": "10"
+      },
+      {
+        "bn": "১২ প্রকার",
+        "en": "12"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "মূত্র, মল, বীর্য, রক্ত, মৃতদেহ, কুকুর, শূকর, মদ, কাফির (সাবধানতামূলক) ও নাপাক-ভক্ষী উটের ঘাম — মোট দশ প্রকার।",
+    "explanationEn": "Urine, feces, semen, blood, carcass, dog, pig, wine, the kafir (as precaution) and the sweat of a najasa-eating camel — ten in all.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৪–৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lessons 4–5"
+  },
+  {
+    "id": "q115",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "নিচের কোনটির রক্ত পাক?",
+    "qEn": "The blood of which of the following is pure?",
+    "options": [
+      {
+        "bn": "মাছ",
+        "en": "Fish"
+      },
+      {
+        "bn": "ছাগল",
+        "en": "Goat"
+      },
+      {
+        "bn": "মুরগি",
+        "en": "Hen"
+      },
+      {
+        "bn": "মানুষ",
+        "en": "Human"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "যে প্রাণীর জবাইয়ের সময় রক্ত ফিনকি দিয়ে বের হয় না (মাছ, ব্যাঙ, মশা-মাছি) তার রক্ত পাক; মানুষ ও ছাগল-মুরগির রক্ত নাপাক।",
+    "explanationEn": "Blood of animals that do not gush when slaughtered (fish, frogs, mosquitoes, flies) is pure; blood of humans, goats and hens is najis.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৫, মসলা ৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 5, masala 7"
+  },
+  {
+    "id": "q116",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "নিচের কোনটি দশ নাজাসাতের একটি?",
+    "qEn": "Which of the following is one of the ten najasat?",
+    "options": [
+      {
+        "bn": "সিরকা",
+        "en": "Vinegar"
+      },
+      {
+        "bn": "মাছের রক্ত",
+        "en": "Fish blood"
+      },
+      {
+        "bn": "জলচর শূকর",
+        "en": "Aquatic pig"
+      },
+      {
+        "bn": "মদ",
+        "en": "Wine"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "মদ দশ নাজাসাতের অন্তর্গত। সিরকা পাক (মদ সিরকায় রূপ নিলে পাক হয়), মাছের রক্ত পাক, আর জলচর কুকুর-শূকর পাক।",
+    "explanationEn": "Wine is among the ten najasat. Vinegar is pure (wine becoming vinegar is purified), fish blood is pure and aquatic dogs/pigs are pure.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৪–৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lessons 4–5"
+  },
+  {
+    "id": "q117",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "স্থলচর কুকুরের কোন অংশ নাপাক?",
+    "qEn": "Which parts of a land dog are najis?",
+    "options": [
+      {
+        "bn": "শুধু লালা",
+        "en": "Only the saliva"
+      },
+      {
+        "bn": "ঘাম, লালা ও লোম — সবই",
+        "en": "Sweat, saliva and hair — all of them"
+      },
+      {
+        "bn": "শুধু লোম",
+        "en": "Only the hair"
+      },
+      {
+        "bn": "কোনোটিই নয়",
+        "en": "None of them"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "বইয়ে বলা হয়েছে স্থলচর কুকুর ও শূকরের ঘাম, লালা, এমনকি লোমও নাপাক।",
+    "explanationEn": "The book states that the sweat, saliva and even hair of land dogs and pigs are najis.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 5"
+  },
+  {
+    "id": "q118",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "মুতাহহির (পবিত্রকারী বস্তু) কয় প্রকার?",
+    "qEn": "How many kinds of purifying agents (mutahharat) are there?",
+    "options": [
+      {
+        "bn": "৪ প্রকার",
+        "en": "4"
+      },
+      {
+        "bn": "১০ প্রকার",
+        "en": "10"
+      },
+      {
+        "bn": "৬ প্রকার",
+        "en": "6"
+      },
+      {
+        "bn": "৭ প্রকার",
+        "en": "7"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "পানি, ভূমি, সূর্য, ইস্তিহালা, ইনকিলাব, ইন্তিকাল, ইসলাম, তাবায়িয়ত, ইস্তিবরা ও মুসলিমের অন্তর্হিত থাকা — দশ প্রকার।",
+    "explanationEn": "Water, earth, sun, istihala, inqilab, intiqal, Islam, tabaiyyat, istibra and the absence of a Muslim — ten.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭–৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lessons 7–8"
+  },
+  {
+    "id": "q119",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "পানি কয় প্রকার?",
+    "qEn": "How many kinds of water are there?",
+    "options": [
+      {
+        "bn": "দুই প্রকার",
+        "en": "Two"
+      },
+      {
+        "bn": "তিন প্রকার",
+        "en": "Three"
+      },
+      {
+        "bn": "পাঁচ প্রকার",
+        "en": "Five"
+      },
+      {
+        "bn": "চার প্রকার (জারি, বৃষ্টি, কুর, ক্বলীল)",
+        "en": "Four (flowing, rain, kurr, qalil)"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "জারি (বহমান), বর্ষণকালের বৃষ্টির পানি, কুর ও ক্বলীল (স্বল্প) — এই চার প্রকার।",
+    "explanationEn": "Flowing, rain-while-raining, kurr and qalil (little) water — four kinds.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 7"
+  },
+  {
+    "id": "q120",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ক্বলীল (স্বল্প) পানিতে সামান্য নাপাকি পড়লে কী হয়?",
+    "qEn": "What happens when a little najasa falls into qalil (little) water?",
+    "options": [
+      {
+        "bn": "সব পানি নাপাক হয়ে যায়",
+        "en": "All of the water becomes najis"
+      },
+      {
+        "bn": "কেবল ওই জায়গাটুকু নাপাক হয়",
+        "en": "Only that spot becomes najis"
+      },
+      {
+        "bn": "রং না বদলালে পাক থাকে",
+        "en": "It stays pure unless the colour changes"
+      },
+      {
+        "bn": "মাকরুহ হয়, নাপাক নয়",
+        "en": "It becomes makruh, not najis"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "ক্বলীল পানিতে যত সামান্য নাপাকিই পড়ুক, পরিবর্তন না হলেও সবটা নাপাক। রং-গন্ধ-স্বাদের শর্ত কুর, জারি ও বৃষ্টির পানির ক্ষেত্রে।",
+    "explanationEn": "Any najasa, however small, makes all of the qalil water najis even without change; the colour/smell/taste condition applies to kurr, flowing and rain water.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭, মসলা ১৬–১৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 7, masala 16–17"
+  },
+  {
+    "id": "q121",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "প্রস্রাবে নাপাক হওয়া কাপড় কম পানিতে ধোয়ার নিয়ম কী?",
+    "qEn": "How is a cloth made najis by urine washed with little water?",
+    "options": [
+      {
+        "bn": "একবার ধুলেই যথেষ্ট",
+        "en": "One wash suffices"
+      },
+      {
+        "bn": "তিনবার ধুতে হবে",
+        "en": "Washed three times"
+      },
+      {
+        "bn": "দুইবার ধুয়ে প্রতিবার নিঙড়াতে হবে",
+        "en": "Washed twice, wringing each time"
+      },
+      {
+        "bn": "সাতবার ধুতে হবে",
+        "en": "Washed seven times"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "বইয়ের নিয়মে মূল নাপাকি দূর করার পর পেশাবের ক্ষেত্রে ক্বলীল পানিতে দুইবার ধুয়ে নিঙড়াতে হয়; অন্য নাপাকিতে একবার।",
+    "explanationEn": "After removing the najasa, urine requires two washes with qalil water, each followed by wringing; other najasat need one.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 7"
+  },
+  {
+    "id": "q122",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "যে দুগ্ধপায়ী শিশু এখনও বাইরের খাবার খায় না, তার প্রস্রাব লাগলে ক্বলীল পানিতে কীভাবে পাক করতে হয়?",
+    "qEn": "How is the urine of a nursing infant who does not yet eat other food purified with qalil water?",
+    "options": [
+      {
+        "bn": "দুইবার ধুতে হবে",
+        "en": "Two washes"
+      },
+      {
+        "bn": "তিনবার ধুতে হবে",
+        "en": "Three washes"
+      },
+      {
+        "bn": "একবার ধোয়াই যথেষ্ট (সাবধানতায় নিঙড়ানো)",
+        "en": "One wash suffices (wringing as a precaution)"
+      },
+      {
+        "bn": "ধোয়ার দরকার নেই",
+        "en": "No washing is needed"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "বইয়ে এই শিশুর প্রস্রাবের ক্ষেত্রে একবার ধোয়াই যথেষ্ট বলা হয়েছে, তবে আবশ্যক সাবধানতায় নিঙড়ে নেওয়া উচিত।",
+    "explanationEn": "The book says one wash is enough for such an infant’s urine, though wringing is advisable as an obligatory precaution.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭, মসলা ১৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 7, masala 18"
+  },
+  {
+    "id": "q123",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ক্বলীল পানিতে নাপাক পাত্র পাক করতে নাপাকি দূর করার পর কয়বার পানি ভরে খালি করতে হয়?",
+    "qEn": "With qalil water, how many times must a najis utensil be filled and emptied after removing the najasa?",
+    "options": [
+      {
+        "bn": "তিনবার",
+        "en": "Three times"
+      },
+      {
+        "bn": "একবার",
+        "en": "Once"
+      },
+      {
+        "bn": "দুইবার",
+        "en": "Twice"
+      },
+      {
+        "bn": "সাতবার",
+        "en": "Seven times"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ে বলা হয়েছে ক্বলীল পানিতে পাত্র পাক করতে নাপাকি দূর করার পর তিনবার পানি ভরে খালি করতে হবে।",
+    "explanationEn": "The book says to fill the utensil with water and empty it three times after removing the najasa.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 7"
+  },
+  {
+    "id": "q124",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "রাস্তায় হাঁটার ফলে পায়ের তলা বা জুতার তলায় লাগা নাপাকি কীভাবে দূর হতে পারে?",
+    "qEn": "How can najasa on the sole of the foot or shoe from walking be removed?",
+    "options": [
+      {
+        "bn": "কেবল সূর্যের আলোয় শুকালে",
+        "en": "Only by drying in sunlight"
+      },
+      {
+        "bn": "কেবল ফুঁ দিয়ে",
+        "en": "Only by blowing on it"
+      },
+      {
+        "bn": "কেবল সাত দিন রেখে দিলে",
+        "en": "Only by leaving it seven days"
+      },
+      {
+        "bn": "পাক ও শুকনো ভূমিতে হাঁটলে",
+        "en": "By walking on pure, dry ground"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "ভূমি মুতাহহিরগুলোর একটি: পাক ও শুকনো ভূমিতে হাঁটার ফলে নাপাকি দূর হলে পায়ের তলা বা জুতার তলা পাক হয়ে যায়।",
+    "explanationEn": "Earth is one of the purifiers: walking on pure, dry ground removing the najasa purifies the sole of the foot or shoe.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 8"
+  },
+  {
+    "id": "q125",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "মদ সিরকায় পরিণত হলে তা পাক হয়ে যায় — এটি কোন মুতাহহিরের উদাহরণ?",
+    "qEn": "Wine turning into vinegar becomes pure — which purifier is this an example of?",
+    "options": [
+      {
+        "bn": "ইস্তিহালা",
+        "en": "Istihala"
+      },
+      {
+        "bn": "ইনকিলাব",
+        "en": "Inqilab"
+      },
+      {
+        "bn": "ইন্তিকাল",
+        "en": "Intiqal"
+      },
+      {
+        "bn": "তাবায়িয়ত",
+        "en": "Tabaiyyat"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "ইনকিলাব হলো বৈশিষ্ট্য বা গুণ আমূল বদলে যাওয়া — যেমন মদ সিরকা হয়ে গেলে।",
+    "explanationEn": "Inqilab is a radical change of nature — as when wine becomes vinegar.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 8"
+  },
+  {
+    "id": "q126",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "নাপাক কাঠ পুড়ে ছাই হয়ে গেলে ছাই পাক হয়ে যায় — এটি কোন মুতাহহির?",
+    "qEn": "Najis wood burned to ash makes the ash pure — which purifier is this?",
+    "options": [
+      {
+        "bn": "ইনকিলাব",
+        "en": "Inqilab"
+      },
+      {
+        "bn": "ইস্তিহালা",
+        "en": "Istihala"
+      },
+      {
+        "bn": "ইন্তিকাল",
+        "en": "Intiqal"
+      },
+      {
+        "bn": "ইস্তিবরা",
+        "en": "Istibra"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "ইস্তিহালা মানে নাপাক বস্তু অন্য বস্তুতে রূপান্তরিত হওয়া।",
+    "explanationEn": "Istihala means a najis thing turning into another thing.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 8"
+  },
+  {
+    "id": "q127",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "কোনো কাফির ইসলাম গ্রহণ করলে তার হুকুম কী?",
+    "qEn": "What is the ruling when a kafir embraces Islam?",
+    "options": [
+      {
+        "bn": "চল্লিশ দিন নাপাক থাকে",
+        "en": "He stays najis for forty days"
+      },
+      {
+        "bn": "আলাদা পানিতে সাতবার গোসল না করা পর্যন্ত নাপাক থাকে",
+        "en": "He stays najis until seven washes"
+      },
+      {
+        "bn": "তার পরিধেয় সব বস্ত্র আলাদাভাবে ধুতেই হয়",
+        "en": "All his clothes must be washed separately"
+      },
+      {
+        "bn": "সে পাক হয়ে যায়",
+        "en": "He becomes pure"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "বইয়ে ইসলামকে মুতাহহির বলা হয়েছে: ইসলাম গ্রহণ করলে কাফির পাক হয়, তাই তার পরিধেয় বস্ত্র আলাদাভাবে পাক করার প্রয়োজন নেই।",
+    "explanationEn": "The book lists Islam as a purifier: a kafir who embraces Islam becomes pure, so his clothes need no separate purification.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 8"
+  },
+  {
+    "id": "q128",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "মসজিদ নাপাক হয়ে গেলে কী করা ওয়াজিব?",
+    "qEn": "What is obligatory if a mosque becomes najis?",
+    "options": [
+      {
+        "bn": "তৎক্ষণাৎ পাক করা",
+        "en": "To purify it immediately"
+      },
+      {
+        "bn": "পরের জুমা পর্যন্ত অপেক্ষা করা",
+        "en": "To wait until the next Friday"
+      },
+      {
+        "bn": "তা অবহেলা করা যায়",
+        "en": "It may be ignored"
+      },
+      {
+        "bn": "মসজিদ বন্ধ করে দেওয়া",
+        "en": "To close the mosque"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "মসজিদ নাপাক করা জায়েজ নয়; নাপাক হলে তৎক্ষণাৎ পাক করা ওয়াজিব, নিজে সক্ষম না হলে অন্যকে জানাতে হবে।",
+    "explanationEn": "It is not permissible to make a mosque najis; if it becomes najis it must be purified at once, or someone informed if one cannot.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৬, মসলা ১৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 6, masala 15"
+  },
+  {
+    "id": "q129",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "অজুতে মুখমণ্ডল কোন দিক থেকে ধুতে হয়?",
+    "qEn": "In which direction is the face washed in wudu?",
+    "options": [
+      {
+        "bn": "নিচ থেকে উপরের দিকে",
+        "en": "From bottom to top"
+      },
+      {
+        "bn": "ডান থেকে বামে",
+        "en": "From right to left"
+      },
+      {
+        "bn": "উপর থেকে নিচের দিকে",
+        "en": "From top to bottom"
+      },
+      {
+        "bn": "যেকোনো দিকে",
+        "en": "In any direction"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "মুখ ধোয়া হবে কপালের চুল ওঠার জায়গা থেকে চিবুক পর্যন্ত উপর থেকে নিচে; নিচ থেকে উপরে ধোয়া জায়েজ নয়।",
+    "explanationEn": "The face is washed from the hairline to the chin, top to bottom; washing bottom-up is not allowed.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9"
+  },
+  {
+    "id": "q130",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "অজুতে হাত ধোয়ার সময় কোন হাত আগে ধুতে হবে?",
+    "qEn": "Which hand must be washed first in wudu?",
+    "options": [
+      {
+        "bn": "বাম হাত",
+        "en": "The left hand"
+      },
+      {
+        "bn": "দুই হাত একসাথে",
+        "en": "Both together"
+      },
+      {
+        "bn": "ডান হাত",
+        "en": "The right hand"
+      },
+      {
+        "bn": "যেকোনোটি আগে চলে",
+        "en": "Either one"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "অজুতে কনুই থেকে আঙুলের মাথা পর্যন্ত ডান হাত বাম হাতের আগে ধুতে হয়।",
+    "explanationEn": "In wudu the right hand is washed before the left, from the elbow to the fingertips.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯, মসলা ২৬",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9, masala 26"
+  },
+  {
+    "id": "q131",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "অজুতে মাথা মাসেহ কোথায় করতে হবে?",
+    "qEn": "Where must the head be wiped in wudu?",
+    "options": [
+      {
+        "bn": "মাথার সামনের অংশে (চুল ওঠার স্থান থেকে উপরে)",
+        "en": "On the front of the head (above the hairline)"
+      },
+      {
+        "bn": "পুরো মাথায়",
+        "en": "On the whole head"
+      },
+      {
+        "bn": "মাথার পেছনের অংশে",
+        "en": "On the back of the head"
+      },
+      {
+        "bn": "শুধু কপালের ওপর",
+        "en": "Only on the forehead"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "আবশ্যক সাবধানতায় ডান হাতের তালু দিয়ে মাথার সামনের অংশ মাসেহ করতে হয়; এর একাংশে এক আঙুলে মাসেহ যথেষ্ট।",
+    "explanationEn": "As an obligatory precaution the front of the head is wiped with the right palm; one finger over part of it suffices.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9"
+  },
+  {
+    "id": "q132",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "অজুতে পা মাসেহের সীমা কতটুকু?",
+    "qEn": "What are the limits of wiping the feet in wudu?",
+    "options": [
+      {
+        "bn": "শুধু পায়ের আঙুল",
+        "en": "Only the toes"
+      },
+      {
+        "bn": "হাঁটু পর্যন্ত",
+        "en": "Up to the knee"
+      },
+      {
+        "bn": "শুধু গোড়ালি",
+        "en": "Only the heel"
+      },
+      {
+        "bn": "আঙুলের মাথা থেকে পায়ের টাখনু পর্যন্ত",
+        "en": "From the toes to the ankle joint"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "পা মাসেহ লম্বায় আঙুলের মাথা থেকে টাখনু পর্যন্ত, চওড়ায় এক আঙুল যথেষ্ট।",
+    "explanationEn": "The foot wipe is from the toes to the ankle in length; one finger’s width suffices.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯, মসলা ২৯–৩১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9, masala 29–31"
+  },
+  {
+    "id": "q133",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "মাথা ও পা মাসেহ কীসের ভেজা দিয়ে করতে হয়?",
+    "qEn": "With what moisture are the head and feet wiped?",
+    "options": [
+      {
+        "bn": "নতুন পানি নিয়ে",
+        "en": "With fresh water"
+      },
+      {
+        "bn": "অজুতে হাত ধোয়ার পর হাতে অবশিষ্ট ভেজা দিয়ে",
+        "en": "With the moisture remaining on the hand after washing"
+      },
+      {
+        "bn": "ভেজা তোয়ালে দিয়ে",
+        "en": "With a wet towel"
+      },
+      {
+        "bn": "শুকনো হাতে",
+        "en": "With a dry hand"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "মাসেহ করা হাতের তালু ভেজা থাকাই যথেষ্ট; কপালের ভেজা যেন হাতের সাথে না মেশে এবং হাতের ভেজা পায়ের মাসেহের জন্য অবশিষ্ট রাখতে হবে।",
+    "explanationEn": "It is enough that the wiping palm is damp; the palm’s moisture must also be kept for the foot wipe.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯, মসলা ২৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9, masala 27"
+  },
+  {
+    "id": "q134",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "অজুতে নিচের কোনটি ধোয়া ওয়াজিব নয়?",
+    "qEn": "Which of the following need not be washed in wudu?",
+    "options": [
+      {
+        "bn": "কনুই পর্যন্ত হাত",
+        "en": "The hands up to the elbows"
+      },
+      {
+        "bn": "ঠোঁট, চোখ ও নাকের ভেতরের অংশ",
+        "en": "The inside of the lips, eyes and nose"
+      },
+      {
+        "bn": "কপালের চুল ওঠার জায়গা",
+        "en": "The hairline area of the forehead"
+      },
+      {
+        "bn": "চিবুকের নিচ পর্যন্ত মুখ",
+        "en": "The face down to the chin"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "ঠোঁট, চোখ, নাক ও মুখের ভেতরের অংশ ধোয়া ওয়াজিব নয়; বাইরের অংশ ধোয়াই যথেষ্ট।",
+    "explanationEn": "Washing the inside of the lips, eyes, nose and mouth is not obligatory; the outer part suffices.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৯, মসলা ২৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 9, masala 23"
+  },
+  {
+    "id": "q135",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বাড়ির লোকের ভয়ে অজু করলে সেই অজুর হুকুম কী?",
+    "qEn": "What is the ruling on a wudu performed out of fear of one’s household?",
+    "options": [
+      {
+        "bn": "সহিহ",
+        "en": "It is valid"
+      },
+      {
+        "bn": "মাকরুহ কিন্তু সহিহ",
+        "en": "Valid but makruh"
+      },
+      {
+        "bn": "কেবল ওয়াক্ত পার হলে বাতিল",
+        "en": "Void only after the time passes"
+      },
+      {
+        "bn": "বাতিল",
+        "en": "It is void"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "অজু আল্লাহর নৈকট্যের নিয়তে হতে হবে; বাড়ির লোকের ভয়ে করা অজু বাতিল।",
+    "explanationEn": "Wudu must be for nearness to Allah; a wudu done out of fear of family is void.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 10"
+  },
+  {
+    "id": "q136",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "অজু আছে কিনা মনে না থাকলে নামাজের জন্য কী করতে হবে?",
+    "qEn": "If you do not know whether you have wudu, what must you do for prayer?",
+    "options": [
+      {
+        "bn": "অজু করা ওয়াজিব",
+        "en": "Perform wudu"
+      },
+      {
+        "bn": "অজু ধরে নিয়ে নামাজ পড়া",
+        "en": "Assume wudu and pray"
+      },
+      {
+        "bn": "তায়াম্মুম করা",
+        "en": "Do tayammum"
+      },
+      {
+        "bn": "গোসল করা",
+        "en": "Perform ghusl"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "অজু অবস্থায় আছেন কিনা না জানলে নামাজের জন্য অজু করা ওয়াজিব; কিন্তু অজুর পর ভঙ্গের সন্দেহ হলে প্রথম অজুই ধরা হয়।",
+    "explanationEn": "If unsure whether you have wudu, it is obligatory to perform it; but if you doubt after wudu that it was broken, the first wudu stands.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১১, মসলা ৩২–৩৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 11, masala 32–33"
+  },
+  {
+    "id": "q137",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "অজু ছাড়া কুরআনের বর্ণ স্পর্শ করার হুকুম কী?",
+    "qEn": "What is the ruling on touching the script of the Qur’an without wudu?",
+    "options": [
+      {
+        "bn": "জায়েজ",
+        "en": "Permissible"
+      },
+      {
+        "bn": "মুস্তাহাব",
+        "en": "Recommended"
+      },
+      {
+        "bn": "জায়েজ নয়",
+        "en": "Not permissible"
+      },
+      {
+        "bn": "কেবল রমজানে নিষেধ",
+        "en": "Forbidden only in Ramadan"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "অজু ছাড়া কুরআনের বর্ণ স্পর্শ করা জায়েজ নয়; আল্লাহর নাম ও বিশেষ গুণবাচক নামও স্পর্শ করা যায় না।",
+    "explanationEn": "Touching the Qur’anic script, and Allah’s name and special attributive names, without wudu is not permissible.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১১, মসলা ৩৬",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 11, masala 36"
+  },
+  {
+    "id": "q138",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিচের কোনটির ওপর তায়াম্মুম করা জায়েজ?",
+    "qEn": "On which of the following is tayammum permissible?",
+    "options": [
+      {
+        "bn": "কাঁচ",
+        "en": "Glass"
+      },
+      {
+        "bn": "লোহা",
+        "en": "Iron"
+      },
+      {
+        "bn": "ইট",
+        "en": "Brick"
+      },
+      {
+        "bn": "গাছের পাতা",
+        "en": "Tree leaves"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "ভূমি হিসেবে গণ্য ও শুকনো বস্তু — মাটি, বালি, পাথর, ইট, সিমেন্ট — এর ওপর তায়াম্মুম জায়েজ; কাঁচ, গাছ-গাছড়া, ছাই, লোহা ও কাপড়ের ওপর জায়েজ নয়।",
+    "explanationEn": "Dry things reckoned as earth — soil, sand, stone, brick, cement — are valid; glass, plants, ash, iron and cloth are not.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১২, মসলা ৩৭–৩৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 12, masala 37–38"
+  },
+  {
+    "id": "q139",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "নাপাক ভূমির ওপর তায়াম্মুম করা যাবে কি?",
+    "qEn": "May tayammum be done on najis ground?",
+    "options": [
+      {
+        "bn": "না, শুকনো হলেও না",
+        "en": "No, even if dry"
+      },
+      {
+        "bn": "হ্যাঁ, শুকনো হলে",
+        "en": "Yes, if dry"
+      },
+      {
+        "bn": "হ্যাঁ, সূর্যের তাপ লাগলে",
+        "en": "Yes, if touched by sunlight"
+      },
+      {
+        "bn": "কেবল সফরে",
+        "en": "Only while travelling"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "নাপাক ভূমি শুকনো থাকলেও তায়াম্মুম জায়েজ নয়; ছিনতাই করা ভূমিতেও না।",
+    "explanationEn": "Najis ground is not valid for tayammum even if dry, nor is usurped ground.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১২, মসলা ৩৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 12, masala 39"
+  },
+  {
+    "id": "q140",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "ফজরের নামাজের সময় কখন শেষ হয়?",
+    "qEn": "When does the time for Fajr prayer end?",
+    "options": [
+      {
+        "bn": "সূর্য মাথার ওপরে এলে",
+        "en": "When the sun is overhead"
+      },
+      {
+        "bn": "সূর্যাস্তে",
+        "en": "At sunset"
+      },
+      {
+        "bn": "মধ্যরাতে",
+        "en": "At midnight"
+      },
+      {
+        "bn": "সূর্যোদয়ের সাথে",
+        "en": "At sunrise"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "ফজরের সময় পূর্ব দিগন্তে আলো ফোটা থেকে সূর্যোদয় পর্যন্ত।",
+    "explanationEn": "Fajr time is from the dawn light in the east until sunrise.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 13"
+  },
+  {
+    "id": "q141",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "মগরিব ও এশার নামাজের শেষ সময় কখন?",
+    "qEn": "Until when is the time for Maghrib and Isha prayers?",
+    "options": [
+      {
+        "bn": "সূর্যাস্তের এক ঘণ্টা পর পর্যন্ত",
+        "en": "One hour after sunset"
+      },
+      {
+        "bn": "মধ্যরাত পর্যন্ত",
+        "en": "Until midnight"
+      },
+      {
+        "bn": "সূর্যোদয় পর্যন্ত",
+        "en": "Until sunrise"
+      },
+      {
+        "bn": "কেবল পশ্চিমের লালিমা থাকা পর্যন্ত",
+        "en": "Only while the western redness remains"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "মগরিব ও এশা সূর্যাস্ত থেকে মধ্যরাত (সূর্যাস্ত থেকে ফজর পর্যন্ত সময়ের অর্ধেক) পর্যন্ত; মগরিব আগে পড়তে হয়।",
+    "explanationEn": "Maghrib and Isha run from sunset until midnight (half of the time from sunset to dawn), with Maghrib first.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 13"
+  },
+  {
+    "id": "q142",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিচের কোনটি পরে নামাজ পড়া জায়েজ?",
+    "qEn": "In which of the following is prayer permissible?",
+    "options": [
+      {
+        "bn": "শিয়ালের চামড়ার কোট",
+        "en": "A fox-skin coat"
+      },
+      {
+        "bn": "ভেড়ার পশমের কোট",
+        "en": "A sheep-wool coat"
+      },
+      {
+        "bn": "মৃত পশুর চামড়ার বেল্ট",
+        "en": "A belt of dead animal skin"
+      },
+      {
+        "bn": "ছিনতাই করা কাপড়",
+        "en": "A usurped garment"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "হারাম মাংসের পশুর চামড়া-পশম (শিয়াল) ও মৃত পশুর চামড়া এবং ছিনতাইকৃত বস্ত্রে নামাজ জায়েজ নয়; হালাল ভেড়ার পশম ঠিক।",
+    "explanationEn": "Skin or hair of animals whose meat is haram (fox), skin of dead animals and usurped garments are not valid for prayer; lawful sheep wool is fine.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 14"
+  },
+  {
+    "id": "q143",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ছিনতাই করা পোশাক—তা জেনেও পরে নামাজ পড়লে নামাজের হুকুম কী?",
+    "qEn": "What is the ruling if one prays in a garment known to be usurped?",
+    "options": [
+      {
+        "bn": "নামাজ সহিহ",
+        "en": "The prayer is valid"
+      },
+      {
+        "bn": "নামাজ সহিহ কিন্তু গুনাহ হবে না",
+        "en": "Valid with no sin"
+      },
+      {
+        "bn": "কেবল কাযা মুস্তাহাব",
+        "en": "Qaza is only recommended"
+      },
+      {
+        "bn": "নামাজ বাতিল",
+        "en": "The prayer is void"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "পোশাক ছিনতাইকৃত জেনেও পরে নামাজ পড়লে নামাজ বাতিল; না জেনে পড়ে পরে জানলে সেই নামাজ ঠিক।",
+    "explanationEn": "Praying knowingly in a usurped garment voids the prayer; if one learns it only afterwards, that prayer stands.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 14"
+  },
+  {
+    "id": "q144",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নবী (সা.) ও ইমামদের কবরের সামনে নামাজ পড়ার সময় কী নিষিদ্ধ?",
+    "qEn": "What is prohibited when praying near the graves of the Prophet and Imams?",
+    "options": [
+      {
+        "bn": "তাঁদের কবরের দিকে পিঠ দিয়ে নামাজ পড়া",
+        "en": "Praying with one’s back toward their graves"
+      },
+      {
+        "bn": "কবরের দিকে মুখ করে নামাজ পড়া",
+        "en": "Praying facing the graves"
+      },
+      {
+        "bn": "কবরের পাশে সিজদা করা",
+        "en": "Prostrating beside the graves"
+      },
+      {
+        "bn": "সেখানে কুরআন পড়া",
+        "en": "Reciting the Qur’an there"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ের ভাষ্য: নবী (সা.) ও ইমামদের কবরের দিকে পিঠ দিয়ে নামাজ পড়া যাবে না।",
+    "explanationEn": "The book: one may not pray with one’s back toward the graves of the Prophet (s) and the Imams.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৪, মসলা ৪৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 14, masala 47"
+  },
+  {
+    "id": "q145",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বিমানে নামাজ পড়তে চাইলে কিবলার ব্যাপারে কী করতে হবে?",
+    "qEn": "If praying on an aeroplane, what must one do about the qibla?",
+    "options": [
+      {
+        "bn": "যেকোনো দিকে ফিরে পড়া যাবে",
+        "en": "Pray in any direction"
+      },
+      {
+        "bn": "কেবল পূর্ব দিকে ফিরে",
+        "en": "Face east only"
+      },
+      {
+        "bn": "কা‘বার দিকে ফিরে নামাজ পড়তে হবে",
+        "en": "Face the Ka‘ba"
+      },
+      {
+        "bn": "বিমানে নামাজ পড়া সম্পূর্ণ নিষিদ্ধ",
+        "en": "Prayer on a plane is totally forbidden"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "কা‘বার দিকে ফেরার বিধান কা‘বার ঠিক ওপরের শূন্যস্থানের জন্যও প্রযোজ্য, তাই বিমানেও কা‘বার দিকে ফিরতে হবে।",
+    "explanationEn": "The rule of facing the Ka‘ba also applies to the space above it, so one must face it even on a plane.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 15"
+  },
+  {
+    "id": "q146",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "কিবলার দিক নির্ণয়ে অসুবিধা হলে কার সাক্ষ্যের ওপর ভরসা করা যায়?",
+    "qEn": "Whose testimony may one rely on when the qibla direction is hard to determine?",
+    "options": [
+      {
+        "bn": "যেকোনো একজন পথচারীর",
+        "en": "Any one passer-by"
+      },
+      {
+        "bn": "কেবল ইমামের",
+        "en": "Only the imam’s"
+      },
+      {
+        "bn": "কা‘বার দিক সম্পর্কে অবহিত দুজন আদিল ব্যক্তির",
+        "en": "Two just persons who know the direction"
+      },
+      {
+        "bn": "কারও সাক্ষ্যে নয়, কেবল অনুমানে",
+        "en": "No one; only guesswork"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "বইয়ের নিয়মে কা‘বার দিক জানেন এমন দুজন আদিল ব্যক্তির সাক্ষ্য, সেখানকার মানুষের নামাজের দিক ও মসজিদের মেহরাবের ওপর ভরসা করা যায়।",
+    "explanationEn": "Per the book one may rely on two just persons who know, the direction local people pray, and the mosque mihrab.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৫, মসলা ৪৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 15, masala 48"
+  },
+  {
+    "id": "q147",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "আজানে মোট কয়টি বাক্য আছে?",
+    "qEn": "How many phrases does the adhan have in total?",
+    "options": [
+      {
+        "bn": "১৮টি",
+        "en": "18"
+      },
+      {
+        "bn": "১৭টি",
+        "en": "17"
+      },
+      {
+        "bn": "১২টি",
+        "en": "12"
+      },
+      {
+        "bn": "২০টি",
+        "en": "20"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ে আজানকে আঠারোটি বাক্যের সমষ্টি বলা হয়েছে; ইকামত সতেরোটি।",
+    "explanationEn": "The book describes the adhan as eighteen phrases; the iqama has seventeen.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 15"
+  },
+  {
+    "id": "q148",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নারীদের আজানে কী বলা যথেষ্ট?",
+    "qEn": "What suffices for women in the adhan?",
+    "options": [
+      {
+        "bn": "পূর্ণ আঠারো বাক্য",
+        "en": "All eighteen phrases"
+      },
+      {
+        "bn": "শুধু ‘হাইয়া আলাস সালাহ’",
+        "en": "Only “hayya ‘ala al-salah”"
+      },
+      {
+        "bn": "কিছুই বলা যথেষ্ট নয়",
+        "en": "Nothing suffices"
+      },
+      {
+        "bn": "এক তাকবির ও দুই শাহাদত",
+        "en": "One takbir and the two shahadas"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "নারীদের জন্য আজানে এক তাকবির ও দুই শাহাদত বলা যথেষ্ট; আজান শোনার পর ইকামতের স্থানে দুই শাহাদতও যথেষ্ট।",
+    "explanationEn": "For women one takbir and the two shahadas suffices; after hearing an adhan the two shahadas alone may replace the iqama.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৫, মসলা ৫০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 15, masala 50"
+  },
+  {
+    "id": "q149",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "জামাতে নামাজ হলে আজান ও ইকামত কতবার দিলে যথেষ্ট?",
+    "qEn": "How often must adhan and iqama be given for a congregational prayer?",
+    "options": [
+      {
+        "bn": "দুইবার",
+        "en": "Twice"
+      },
+      {
+        "bn": "একবার",
+        "en": "Once"
+      },
+      {
+        "bn": "প্রতি রাকাতে একবার",
+        "en": "Once per rak‘ah"
+      },
+      {
+        "bn": "কেবল ইমাম ছাড়া সবাই আলাদা",
+        "en": "Everyone separately except the imam"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "জামাতে একবার আজান ও ইকামত দেওয়াই যথেষ্ট, সে ইমাম হোক বা মুক্তাদি।",
+    "explanationEn": "In congregation one adhan and iqama suffices, whether by the imam or a follower.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৫, মসলা ৪৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 15, masala 49"
+  },
+  {
+    "id": "q150",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিয়ত নিয়ে বইয়ের ভাষ্য কোনটি?",
+    "qEn": "Which is the book’s ruling about the intention of prayer?",
+    "options": [
+      {
+        "bn": "নিয়ত না থাকলেও সহিহ",
+        "en": "Valid even without intention"
+      },
+      {
+        "bn": "লোকদেখানো বা পরিবারের ভয়ে পড়লে নামাজ বাতিল",
+        "en": "Prayer offered to show off or from fear of family is void"
+      },
+      {
+        "bn": "লোকদেখানো হলে সওয়াব কম, নামাজ সহিহ",
+        "en": "Valid with less reward if for show"
+      },
+      {
+        "bn": "শুধু মনের নিয়ত সম্ভব নয়",
+        "en": "A mental intention is impossible"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "নামাজ আল্লাহর নৈকট্যের জন্য হতে হবে; নিজের প্রশংসা বা পরিবারের ভয়ে পড়লে নামাজ বাতিল।",
+    "explanationEn": "Prayer must be for nearness to Allah; praying for praise or from fear of family voids it.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৬, মসলা ৫৫–৫৬",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 16, masala 55–56"
+  },
+  {
+    "id": "q151",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "তাকবিরাতুল ইহরাম ইচ্ছাকৃতভাবে একাধিকবার বললে কী করতে হয়?",
+    "qEn": "What must one do if the opening takbir is intentionally repeated?",
+    "options": [
+      {
+        "bn": "কিছু হবে না",
+        "en": "Nothing happens"
+      },
+      {
+        "bn": "দুটি সাহু সিজদা দিতে হবে",
+        "en": "Perform two sajdahs of sahw"
+      },
+      {
+        "bn": "কেবল শেষ রাকাত বাদ যাবে",
+        "en": "Only the last rak‘ah is lost"
+      },
+      {
+        "bn": "নতুন করে নামাজ শুরু করতে হবে",
+        "en": "Start the prayer afresh"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "ইচ্ছাকৃতভাবে বেশি বললে নামাজ বাতিল; তাই শুদ্ধভাবে একবার বলার পর পুনরাবৃত্তি না করে নতুন করে শুরু করতে হয়।",
+    "explanationEn": "Saying it intentionally more than once voids the prayer, so it must not be repeated; one starts anew.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৬, মসলা ৫৭–৬০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 16, masala 57–60"
+  },
+  {
+    "id": "q152",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "সূরা হামদের পর কেউ সূরা ফীল পড়লে আর কী পড়তে হয়?",
+    "qEn": "If someone recites Surah al-Fil after al-Hamd, what else must he recite?",
+    "options": [
+      {
+        "bn": "সূরা কুরাইশও",
+        "en": "Surah Quraysh too"
+      },
+      {
+        "bn": "সূরা কদর",
+        "en": "Surah al-Qadr"
+      },
+      {
+        "bn": "সূরা ইখলাস",
+        "en": "Surah al-Ikhlas"
+      },
+      {
+        "bn": "আর কিছু পড়তে হয় না",
+        "en": "Nothing more"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ের মাসআলায় সূরা ফীল ও কুরাইশ এক সূরা গণ্য; তাই ফীল পড়লে কুরাইশও পড়তে হয়।",
+    "explanationEn": "The book counts al-Fil and Quraysh as one surah, so if al-Fil is recited, Quraysh must be too.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৭, মসলা ৬৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 17, masala 63"
+  },
+  {
+    "id": "q153",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "কোন নামাজগুলোর প্রথম দুই রাকাতে পুরুষদের জোরে কিরাআত পড়া ওয়াজিব?",
+    "qEn": "In which prayers is audible recitation obligatory for men in the first two rak‘ahs?",
+    "options": [
+      {
+        "bn": "যোহর ও আসর",
+        "en": "Dhuhr and Asr"
+      },
+      {
+        "bn": "কেবল ফজর",
+        "en": "Only Fajr"
+      },
+      {
+        "bn": "ফজর, মগরিব ও এশা",
+        "en": "Fajr, Maghrib and Isha"
+      },
+      {
+        "bn": "সব নামাজে",
+        "en": "All prayers"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "ফজর, মগরিব ও এশার প্রথম দুই রাকাতে জোরে পড়া ওয়াজিব; যোহর, আসর ও শেষ রাকাতগুলোতে আস্তে।",
+    "explanationEn": "Audible recitation is obligatory in the first two rak‘ahs of Fajr, Maghrib and Isha; silent in Dhuhr, Asr and the last rak‘ahs.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৭, মসলা ৬৬–৬৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 17, masala 66–67"
+  },
+  {
+    "id": "q154",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "সিজদায় মাটিতে কয়টি অঙ্গ রাখতে হয়?",
+    "qEn": "How many body parts must rest on the ground in sajdah?",
+    "options": [
+      {
+        "bn": "পাঁচটি",
+        "en": "Five"
+      },
+      {
+        "bn": "ছয়টি",
+        "en": "Six"
+      },
+      {
+        "bn": "সাতটি",
+        "en": "Seven"
+      },
+      {
+        "bn": "আটটি",
+        "en": "Eight"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "দুই হাতের তালু, দুই হাঁটু, দুই পায়ের বৃদ্ধাঙ্গুলি ও কপাল — মোট সাতটি অঙ্গ।",
+    "explanationEn": "Two palms, two knees, two big toes and the forehead — seven parts.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 18"
+  },
+  {
+    "id": "q155",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "সিজদায় কপাল রাখার স্থান পায়ের আঙুল রাখার স্থান থেকে সর্বোচ্চ কতটা উঁচু-নিচু হতে পারে?",
+    "qEn": "By how much at most may the forehead’s place be higher or lower than the toes’ place in sajdah?",
+    "options": [
+      {
+        "bn": "চার আঙুলের বেশি নয়",
+        "en": "Not more than four fingers"
+      },
+      {
+        "bn": "এক আঙুলের বেশি নয়",
+        "en": "Not more than one finger"
+      },
+      {
+        "bn": "এক হাতের বেশি নয়",
+        "en": "Not more than a hand"
+      },
+      {
+        "bn": "কোনো সীমা নেই",
+        "en": "There is no limit"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ের মসলা ৭০: কপাল ও পায়ের আঙুল রাখার স্থানে চার আঙুলের বেশি উঁচু-নিচু ব্যবধান হতে পারবে না।",
+    "explanationEn": "Masala 70: the places of forehead and toes may not differ by more than four fingers.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৮, মসলা ৭০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 18, masala 70"
+  },
+  {
+    "id": "q156",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিচের কোনটির ওপর সিজদা জায়েজ নয়?",
+    "qEn": "On which of the following is sajdah not permissible?",
+    "options": [
+      {
+        "bn": "বালি",
+        "en": "Sand"
+      },
+      {
+        "bn": "সিমেন্ট",
+        "en": "Cement"
+      },
+      {
+        "bn": "ইট",
+        "en": "Brick"
+      },
+      {
+        "bn": "খাদ্যবস্তু (যেমন রুটি)",
+        "en": "Food (e.g. bread)"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "বালি, মাটি, সিমেন্ট, ইট ও উদ্ভিদজাত বস্তুর ওপর সিজদা করা যায়, তবে তা খাদ্যবস্তু বা পরিধেয় বস্তু হতে পারবে না।",
+    "explanationEn": "Sajdah may be done on sand, soil, cement, brick and plant-based materials, provided they are not edible or wearable.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৮, মসলা ৭১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 18, masala 71"
+  },
+  {
+    "id": "q157",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "তাসবিহে ফাতিমা যাহরা (আ.)-এ ‘আল্লাহু আকবার’ কতবার পড়তে হয়?",
+    "qEn": "In the tasbih of Fatima al-Zahra (a), how many times is “Allahu akbar” recited?",
+    "options": [
+      {
+        "bn": "৩৩ বার",
+        "en": "33 times"
+      },
+      {
+        "bn": "৩৪ বার",
+        "en": "34 times"
+      },
+      {
+        "bn": "১০০ বার",
+        "en": "100 times"
+      },
+      {
+        "bn": "১০ বার",
+        "en": "10 times"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "তাসবিহে যাহরা: ৩৪ বার আল্লাহু আকবার, ৩৩ বার আলহামদু লিল্লাহ ও ৩৩ বার সুবহানাল্লাহ।",
+    "explanationEn": "Tasbih of Zahra: 34× Allahu akbar, 33× al-hamdu lillah and 33× subhan Allah.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৮, মসলা ৭২",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 18, masala 72"
+  },
+  {
+    "id": "q158",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বইয়ের মতে নামাজ ভঙ্গকারী বিষয় মোট কয়টি?",
+    "qEn": "According to the book, how many things invalidate prayer?",
+    "options": [
+      {
+        "bn": "পাঁচটি",
+        "en": "Five"
+      },
+      {
+        "bn": "আটটি",
+        "en": "Eight"
+      },
+      {
+        "bn": "সাতটি",
+        "en": "Seven"
+      },
+      {
+        "bn": "দশটি",
+        "en": "Ten"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "প্রস্রাব-পায়খানা-বায়ু-ঘুম, কিবলা থেকে মুখ ফেরানো, কথা বলা, উচ্চস্বরে হাসা, পার্থিব কান্না, পানাহার, তাকাফফুর ও আমীন বলা — আটটি।",
+    "explanationEn": "Urine/feces/wind/sleep, turning from the qibla, speech, loud laughter, worldly crying, eating/drinking, takaffur and saying Amin — eight.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 19"
+  },
+  {
+    "id": "q159",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ভুলে কিবলা থেকে ভিন্ন দিকে ফিরে নামাজ পড়ে পরে জানা গেল; সঠিক কিবলা ডানে-বামে কত ডিগ্রির মধ্যে হলে নামাজ সহিহ?",
+    "qEn": "If one prayed in a wrong direction by mistake, within how many degrees of the true qibla (right or left) is the prayer valid?",
+    "options": [
+      {
+        "bn": "৪৫ ডিগ্রি পর্যন্ত",
+        "en": "Up to 45 degrees"
+      },
+      {
+        "bn": "১৮০ ডিগ্রি পর্যন্ত",
+        "en": "Up to 180 degrees"
+      },
+      {
+        "bn": "এক ডিগ্রিও নয়",
+        "en": "Not even one degree"
+      },
+      {
+        "bn": "৯০ ডিগ্রি পর্যন্ত",
+        "en": "Up to 90 degrees"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "ভুলে অনুমানে পড়ে পরে জানা গেলে সঠিক কিবলা ডানে-বামে ৯০ ডিগ্রি পর্যন্ত হলে নামাজ সহিহ, এর বেশি হলে বাতিল।",
+    "explanationEn": "If prayed by mistake, the prayer is valid if the true qibla is within 90 degrees to either side, void if more.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 19"
+  },
+  {
+    "id": "q160",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নামাজে হাত বেঁধে দাঁড়ানো (তাকাফফুর) সম্পর্কে বইয়ের ভাষ্য কী?",
+    "qEn": "What is the book’s ruling on folding the hands in prayer (takaffur)?",
+    "options": [
+      {
+        "bn": "ইচ্ছাকৃতভাবে করলে নামাজ বাতিল",
+        "en": "Doing it intentionally voids the prayer"
+      },
+      {
+        "bn": "মুস্তাহাব",
+        "en": "Recommended"
+      },
+      {
+        "bn": "ওয়াজিব",
+        "en": "Obligatory"
+      },
+      {
+        "bn": "কোনো প্রভাব নেই",
+        "en": "No effect"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ে তাকাফফুর নামাজ বিনষ্টকারী; ইচ্ছাকৃত করলে বাতিল, ভুলে বা তাকিয়ায় করলে বাতিল নয়।",
+    "explanationEn": "The book lists takaffur among the invalidators; intentionally it voids the prayer, but not by forgetfulness or taqiyya.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-১৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 19"
+  },
+  {
+    "id": "q161",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "সিজদায় গিয়ে রুকু করেছেন কিনা সন্দেহ হলে কী করবেন?",
+    "qEn": "If in sajdah you doubt whether you made ruku, what do you do?",
+    "options": [
+      {
+        "bn": "আবার রুকু করবেন",
+        "en": "Perform ruku again"
+      },
+      {
+        "bn": "নামাজ ভেঙে ফেলবেন",
+        "en": "Break the prayer"
+      },
+      {
+        "bn": "সন্দেহের পরোয়া করবেন না",
+        "en": "Ignore the doubt"
+      },
+      {
+        "bn": "দুটি সাহু সিজদা দেবেন",
+        "en": "Perform two sajdahs of sahw"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "যার স্থান ও সময় পেরিয়ে গেছে এমন কাজের আদায়ে সন্দেহের পরোয়া করতে হয় না।",
+    "explanationEn": "A doubt about an act whose place and time have passed is disregarded.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 20"
+  },
+  {
+    "id": "q162",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "দ্বিতীয় রাকাতে দাঁড়িয়ে সূরা হামদ পড়েছেন কিনা সন্দেহ হলে কী করতে হবে?",
+    "qEn": "If, standing in the second rak‘ah, you doubt whether you recited al-Hamd, what must you do?",
+    "options": [
+      {
+        "bn": "পরোয়া করবেন না",
+        "en": "Ignore it"
+      },
+      {
+        "bn": "নামাজ বাতিল",
+        "en": "The prayer is void"
+      },
+      {
+        "bn": "সূরা হামদ পড়তে হবে",
+        "en": "Recite al-Hamd"
+      },
+      {
+        "bn": "নামাজ ভেঙে নতুন করে পড়বেন",
+        "en": "Break it and start again"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "স্থান পেরিয়ে না গেলে সন্দেহযুক্ত কাজটি আদায় করতে হয়; তাই দাঁড়ানো অবস্থায় হামদ পড়তে হবে।",
+    "explanationEn": "When the place has not passed, the doubted act is performed; so recite al-Hamd while standing.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১, মসলা ৭৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21, masala 77"
+  },
+  {
+    "id": "q163",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "শেষ সিজদার যিকরের পর চার ও পাঁচ রাকাতের মধ্যে সন্দেহ হলে কী করতে হয়?",
+    "qEn": "After the last sajdah’s dhikr, if you doubt between four and five rak‘ahs, what do you do?",
+    "options": [
+      {
+        "bn": "চার ধরে নামাজ শেষ করে দুটি সাহু সিজদা",
+        "en": "Take it as four, finish and perform two sajdahs of sahw"
+      },
+      {
+        "bn": "নামাজ বাতিল",
+        "en": "The prayer is void"
+      },
+      {
+        "bn": "এক রাকাত এহতিয়াত পড়া",
+        "en": "Pray one rak‘ah of ihtiyat"
+      },
+      {
+        "bn": "পাঁচ ধরে আরও এক রাকাত পড়া",
+        "en": "Take it as five and add another rak‘ah"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ের সারণি অনুযায়ী চার ও পাঁচের সন্দেহে চার রাকাত ধরে নামাজ শেষ করে দুটি সিজদায়ে সাহু করতে হয়।",
+    "explanationEn": "Per the book’s table, for a four/five doubt take it as four, finish, and make two sajdahs of sahw.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 20"
+  },
+  {
+    "id": "q164",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "জামাতের ইমামের জন্য সবচেয়ে গুরুত্বপূর্ণ দুটি শর্তের একটি কোনটি?",
+    "qEn": "Which is one of the two key conditions for the imam of a congregation?",
+    "options": [
+      {
+        "bn": "বয়সে সবচেয়ে বড় হওয়া",
+        "en": "Being the oldest"
+      },
+      {
+        "bn": "ধনী হওয়া",
+        "en": "Being wealthy"
+      },
+      {
+        "bn": "কুরআনের হাফেজ হওয়া",
+        "en": "Being a hafiz of the Qur’an"
+      },
+      {
+        "bn": "আদিল (ন্যায়পরায়ণ) হওয়া",
+        "en": "Being just (‘adil)"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "ইমামের দুটি গুরুত্বপূর্ণ শর্ত: আদিল হওয়া এবং (জোরে পড়ার নামাজে) শুদ্ধ কিরাআত।",
+    "explanationEn": "The two key conditions: being just, and correct recitation (in audible prayers).",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21"
+  },
+  {
+    "id": "q165",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "জামাতে ইমামের দাঁড়ানোর স্থান মুক্তাদির স্থান থেকে কতটা উঁচু হলে ক্ষতি নেই?",
+    "qEn": "How much higher than the followers’ place may the imam stand without harm?",
+    "options": [
+      {
+        "bn": "এক হাত",
+        "en": "One hand-span"
+      },
+      {
+        "bn": "তিন আঙুলের কম",
+        "en": "Less than three fingers"
+      },
+      {
+        "bn": "এক মিটার",
+        "en": "One metre"
+      },
+      {
+        "bn": "যতটুকু ইচ্ছা",
+        "en": "Any height"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "ইমামের স্থান মুক্তাদির স্থানের চেয়ে অধিক উঁচু হতে পারবে না; উচ্চতা তিন আঙুলের কম বা ধর্তব্য না হলে সমস্যা নেই।",
+    "explanationEn": "The imam’s place may not be higher; a height under three fingers or negligible is fine.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21"
+  },
+  {
+    "id": "q166",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "জামাতে ইমাম ও মুক্তাদির মাঝে সর্বোচ্চ কতটা ফাঁক থাকতে পারে?",
+    "qEn": "What is the maximum gap allowed between imam and follower in congregation?",
+    "options": [
+      {
+        "bn": "তিন মিটার",
+        "en": "Three metres"
+      },
+      {
+        "bn": "সওয়া এক মিটার",
+        "en": "About 1.25 metres"
+      },
+      {
+        "bn": "দশ মিটার",
+        "en": "Ten metres"
+      },
+      {
+        "bn": "কোনো সীমা নেই",
+        "en": "No limit"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "ইমাম-মুক্তাদির এবং সংযুক্ত মুক্তাদিদের মাঝে সওয়া এক মিটারের বেশি দূরত্ব থাকা চলবে না।",
+    "explanationEn": "There must be no gap greater than about 1.25 m between imam and follower or among connected followers.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21"
+  },
+  {
+    "id": "q167",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "জামাতে মুক্তাদি কোন রাকাতগুলোর কিরাআত থেকে দায়মুক্ত?",
+    "qEn": "From the recitation of which rak‘ahs is a follower exempt in congregation?",
+    "options": [
+      {
+        "bn": "শেষ দুই রাকাত",
+        "en": "The last two rak‘ahs"
+      },
+      {
+        "bn": "সব রাকাত",
+        "en": "All rak‘ahs"
+      },
+      {
+        "bn": "কোনো রাকাত নয়",
+        "en": "None"
+      },
+      {
+        "bn": "প্রথম দুই রাকাত",
+        "en": "The first two rak‘ahs"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "মুক্তাদি প্রথম দুই রাকাতের কিরাআত থেকে দায়মুক্ত; তৃতীয় ও চতুর্থ রাকাতে তাসবিহাতে আরবাআ বা হামদ আস্তে পড়বে।",
+    "explanationEn": "A follower is exempt from the first two rak‘ahs’ recitation; in the third and fourth he recites the tasbihat or al-Hamd silently.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21"
+  },
+  {
+    "id": "q168",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নারী ইমামের পেছনে কারা নামাজ পড়তে পারে?",
+    "qEn": "Who may pray behind a woman imam?",
+    "options": [
+      {
+        "bn": "কেবল নারীরা",
+        "en": "Only women"
+      },
+      {
+        "bn": "নারী ও পুরুষ উভয়ে",
+        "en": "Both women and men"
+      },
+      {
+        "bn": "কেবল পুরুষরা",
+        "en": "Only men"
+      },
+      {
+        "bn": "কেউই নয়",
+        "en": "No one"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "নারী ইমামের পেছনে কেবল নারীরা নামাজ পড়তে পারে; পুরুষের জন্য নারীর ইকতিদায় নামাজ জায়েজ নয়।",
+    "explanationEn": "Only women may follow a woman imam; men may not follow a woman in prayer.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২১, মসলা ৭৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 21, masala 78"
+  },
+  {
+    "id": "q169",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "দুটি জুমার নামাজের মধ্যে অন্তত কত দূরত্ব থাকতে হবে?",
+    "qEn": "What is the minimum distance between two Friday prayers?",
+    "options": [
+      {
+        "bn": "এক কিলোমিটার",
+        "en": "One kilometre"
+      },
+      {
+        "bn": "দুই কিলোমিটার",
+        "en": "Two kilometres"
+      },
+      {
+        "bn": "ছয় কিলোমিটার",
+        "en": "Six kilometres"
+      },
+      {
+        "bn": "পঞ্চাশ কিলোমিটার",
+        "en": "Fifty kilometres"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "দুটি জুমার মাঝে অন্তত ছয় কিলোমিটার দূরত্ব থাকতে হবে; কম হলে যেটি আগে শুরু হয়েছে সেটি সঠিক, অন্যটি বাতিল।",
+    "explanationEn": "Two Friday prayers must be at least six km apart; if closer, the earlier valid one stands and the other is void.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২২",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 22"
+  },
+  {
+    "id": "q170",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "জুমার খুতবা চলাকালীন উপস্থিত ব্যক্তির কথা বলার হুকুম কী?",
+    "qEn": "What is the ruling on speaking during the Friday sermon for one present?",
+    "options": [
+      {
+        "bn": "জায়েজ",
+        "en": "Permissible"
+      },
+      {
+        "bn": "মুস্তাহাব",
+        "en": "Recommended"
+      },
+      {
+        "bn": "হারাম",
+        "en": "Haram"
+      },
+      {
+        "bn": "মাকরুহ",
+        "en": "Makruh"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "জুমায় উপস্থিত ব্যক্তির জন্য খুতবার সময় কথা বলা হারাম এবং খুতবা শোনা কর্তব্য।",
+    "explanationEn": "For one present at Friday prayer, speaking during the sermon is haram and listening is a duty.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২২",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 22"
+  },
+  {
+    "id": "q171",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বইয়ের হিসাব অনুযায়ী যাতায়াতের মোট দূরত্ব কত হলে চার রাকাতি নামাজ কসর হয়?",
+    "qEn": "By the book’s reckoning, at what total travel distance do four-rak‘ah prayers become shortened?",
+    "options": [
+      {
+        "bn": "৪৬ কি.মি. বা তার বেশি",
+        "en": "46 km or more"
+      },
+      {
+        "bn": "১০ কি.মি.",
+        "en": "10 km"
+      },
+      {
+        "bn": "২৫ কি.মি. একমুখী",
+        "en": "25 km one way only"
+      },
+      {
+        "bn": "১০০ কি.মি.",
+        "en": "100 km"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "যাতায়াতের মোট রাস্তা ৪৬ কিলোমিটার বা বেশি হলে যোহর, আসর ও এশা দুই রাকাত (কসর) হয়।",
+    "explanationEn": "If total travel is 46 km or more, Dhuhr, Asr and Isha are shortened to two rak‘ahs.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২২",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 22"
+  },
+  {
+    "id": "q172",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "কসরের জন্য গন্তব্যে কতদিন অবস্থানের নিয়ত থাকলে আর কসর হয় না?",
+    "qEn": "With the intention of staying how many days at the destination does qasr no longer apply?",
+    "options": [
+      {
+        "bn": "৩ দিন",
+        "en": "Three days"
+      },
+      {
+        "bn": "৫ দিন",
+        "en": "Five days"
+      },
+      {
+        "bn": "৩০ দিন",
+        "en": "Thirty days"
+      },
+      {
+        "bn": "১০ দিন বা তার বেশি",
+        "en": "Ten days or more"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "কসরের শর্ত: যে শহরে যাওয়া হচ্ছে সেখানে ১০ দিন বা তার বেশি থাকার নিয়ত না থাকা, আর সফর গুনাহের জন্য না হওয়া।",
+    "explanationEn": "Condition of qasr: no intention to stay ten days or more at the destination, and the journey must not be sinful.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২২",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 22"
+  },
+  {
+    "id": "q173",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "চন্দ্রগ্রহণ ও সূর্যগ্রহণের সময় কোন নামাজ ওয়াজিব হয়?",
+    "qEn": "Which prayer becomes obligatory at lunar and solar eclipses?",
+    "options": [
+      {
+        "bn": "নামাযে ইস্তিসকা",
+        "en": "Salat al-istisqa"
+      },
+      {
+        "bn": "নামাযে আয়াত",
+        "en": "Salat al-ayat"
+      },
+      {
+        "bn": "নামাযে ঈদ",
+        "en": "Salat al-eid"
+      },
+      {
+        "bn": "নামাযে জানাযা",
+        "en": "Salat al-janaza"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "চন্দ্র-সূর্যগ্রহণ, ভয়ংকর কালো ঝড় ও (আবশ্যক সাবধানতায়) ভূমিকম্পে নামাযে আয়াত ওয়াজিব।",
+    "explanationEn": "Salat al-ayat is obligatory at eclipses, frightening black storms and, as a precaution, earthquakes.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 23"
+  },
+  {
+    "id": "q174",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "নামাযে আয়াত কয় রাকাত এবং প্রতি রাকাতে কয়টি রুকু?",
+    "qEn": "How many rak‘ahs is salat al-ayat and how many rukus per rak‘ah?",
+    "options": [
+      {
+        "bn": "দুই রাকাত; প্রতি রাকাতে একটি রুকু",
+        "en": "Two rak‘ahs; one ruku each"
+      },
+      {
+        "bn": "দুই রাকাত; প্রতি রাকাতে পাঁচটি রুকু",
+        "en": "Two rak‘ahs; five rukus each"
+      },
+      {
+        "bn": "চার রাকাত; প্রতি রাকাতে দুটি রুকু",
+        "en": "Four rak‘ahs; two rukus each"
+      },
+      {
+        "bn": "তিন রাকাত; প্রতি রাকাতে তিনটি রুকু",
+        "en": "Three rak‘ahs; three rukus each"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "নামাযে আয়াত পাঁচ রুকুবিশিষ্ট দুই রাকাত নামাজ।",
+    "explanationEn": "Salat al-ayat is two rak‘ahs with five rukus.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 23"
+  },
+  {
+    "id": "q175",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "যোহরের ওয়াজিব নামাজের আগে কত রাকাত নফল পড়া হয়?",
+    "qEn": "How many rak‘ahs of nafila are prayed before the obligatory Dhuhr prayer?",
+    "options": [
+      {
+        "bn": "২ রাকাত",
+        "en": "2 rak‘ahs"
+      },
+      {
+        "bn": "৪ রাকাত",
+        "en": "4 rak‘ahs"
+      },
+      {
+        "bn": "১০ রাকাত",
+        "en": "10 rak‘ahs"
+      },
+      {
+        "bn": "৮ রাকাত",
+        "en": "8 rak‘ahs"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "বইয়ে যোহরের আগে আট রাকাত (দুই-দুই করে) এবং আসরের আগেও আট রাকাত নফল বলা হয়েছে।",
+    "explanationEn": "The book lists eight rak‘ahs (two by two) before Dhuhr, and likewise eight before Asr.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 24"
+  },
+  {
+    "id": "q176",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "এশার নামাজের পরের নফল কীভাবে পড়তে হয়?",
+    "qEn": "How is the nafila after Isha prayed?",
+    "options": [
+      {
+        "bn": "দুই রাকাত, বসে",
+        "en": "Two rak‘ahs, sitting"
+      },
+      {
+        "bn": "চার রাকাত, দাঁড়িয়ে",
+        "en": "Four rak‘ahs, standing"
+      },
+      {
+        "bn": "এক রাকাত, দাঁড়িয়ে",
+        "en": "One rak‘ah, standing"
+      },
+      {
+        "bn": "আট রাকাত, বসে",
+        "en": "Eight rak‘ahs, sitting"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "এশার পরে দুই রাকাত নফল, যা বসে পড়তে হয়।",
+    "explanationEn": "After Isha, two rak‘ahs of nafila, prayed sitting.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 24"
+  },
+  {
+    "id": "q177",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "মুসাফিরের রোজা ভাঙার ক্ষেত্রে সফর কখন শুরু করতে হবে?",
+    "qEn": "When must the journey begin for a traveller to be allowed to break the fast?",
+    "options": [
+      {
+        "bn": "যোহরের পরে",
+        "en": "After Dhuhr"
+      },
+      {
+        "bn": "আসরের পরে",
+        "en": "After Asr"
+      },
+      {
+        "bn": "যোহরের আগে",
+        "en": "Before Dhuhr"
+      },
+      {
+        "bn": "যেকোনো সময়",
+        "en": "At any time"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "শর্ত: ৪৬ কি.মি. সফর, ফজরের আগে সফরের ইচ্ছা, যোহরের আগে সফর শুরু, সফর গুনাহের না হওয়া। যোহরের পর সফর করলে সেদিন রোজা ভাঙা জায়েজ নয়।",
+    "explanationEn": "Conditions: a 46 km journey, intention before dawn, setting out before Dhuhr, a non-sinful journey. If one sets out after Dhuhr, breaking that day’s fast is not permitted.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৬, মসলা ৯৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 26, masala 95"
+  },
+  {
+    "id": "q178",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "ঈদুল ফিতর ও ঈদুল আযহার দিনে রোজা রাখার হুকুম কী?",
+    "qEn": "What is the ruling on fasting on Eid al-Fitr and Eid al-Adha?",
+    "options": [
+      {
+        "bn": "মুস্তাহাব",
+        "en": "Recommended"
+      },
+      {
+        "bn": "মাকরুহ",
+        "en": "Makruh"
+      },
+      {
+        "bn": "হারাম",
+        "en": "Haram"
+      },
+      {
+        "bn": "ওয়াজিব",
+        "en": "Obligatory"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "ঈদুল ফিতর ও ঈদুল আযহার দিনে রোজা রাখা হারাম।",
+    "explanationEn": "Fasting on the days of Eid al-Fitr and Eid al-Adha is haram.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৬, মসলা ৯৬",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 26, masala 96"
+  },
+  {
+    "id": "q179",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "পূর্ণ এক বছর পরবর্তী রমজান পর্যন্ত অসুস্থতার কারণে রোজা রাখতে পারেনি এমন ব্যক্তির ওপর কী ওয়াজিব?",
+    "qEn": "For one who could not fast through illness until the next Ramadan, what is obligatory?",
+    "options": [
+      {
+        "bn": "কাযা নয়, প্রতি রোজার বদলে ফিদিয়া",
+        "en": "No qaza; fidya for each fast"
+      },
+      {
+        "bn": "শুধু কাযা",
+        "en": "Only qaza"
+      },
+      {
+        "bn": "কাযা ও ফিদিয়া উভয়",
+        "en": "Both qaza and fidya"
+      },
+      {
+        "bn": "কিছুই নয়",
+        "en": "Nothing"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "বইয়ের মতে এই অবস্থায় কাযা ওয়াজিব নয়; প্রতিটি রোজার বদলে খাদ্যশস্য (ফিদিয়া) দুঃস্থকে দিতে হবে।",
+    "explanationEn": "In this case qaza is not obligatory; grain (fidya) is given to the needy for each fast.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৬",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 26"
+  },
+  {
+    "id": "q180",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "যাকাতে মাল কয়টি বস্তুর ওপর ওয়াজিব হয়?",
+    "qEn": "On how many items is zakat on wealth obligatory?",
+    "options": [
+      {
+        "bn": "পাঁচটি",
+        "en": "Five"
+      },
+      {
+        "bn": "সাতটি",
+        "en": "Seven"
+      },
+      {
+        "bn": "বারোটি",
+        "en": "Twelve"
+      },
+      {
+        "bn": "নয়টি",
+        "en": "Nine"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "দুই ধাতু (সোনা-রূপা), তিন পশু (উট, গরু-মহিষ, ভেড়া-ছাগল) ও চার শস্য (গম, যব, খেজুর, কিসমিস) — মোট নয়টি।",
+    "explanationEn": "Two metals (gold, silver), three livestock (camels, cattle, sheep/goats) and four crops (wheat, barley, dates, raisins) — nine.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 27"
+  },
+  {
+    "id": "q181",
+    "category": "fiqh",
+    "difficulty": "hard",
+    "qBn": "সাইয়্যিদ বা বনি হাশিম নন এমন ব্যক্তি নিজের ফিতরা কাদের দিতে পারবে না?",
+    "qEn": "Whom may a non-Sayyid not give his fitra to?",
+    "options": [
+      {
+        "bn": "গরিব মুমিনদের",
+        "en": "Poor believers"
+      },
+      {
+        "bn": "বনি হাশিম গোত্রীয়দের",
+        "en": "Members of Banu Hashim"
+      },
+      {
+        "bn": "ঋণগ্রস্তদের",
+        "en": "The indebted"
+      },
+      {
+        "bn": "আত্মীয়দের",
+        "en": "Relatives"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "যারা সাইয়্যিদ নয় তারা নিজেদের ফিতরা বনি হাশিমকে দিতে পারে না।",
+    "explanationEn": "Those who are not Sayyids may not give their fitra to Banu Hashim.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৭, মসলা ৯৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 27, masala 97"
+  },
+  {
+    "id": "q182",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "উত্তরাধিকারসূত্রে পাওয়া অর্থের ওপর কি খুমস ওয়াজিব?",
+    "qEn": "Is khums obligatory on money received by inheritance?",
+    "options": [
+      {
+        "bn": "হ্যাঁ, পুরোটার ওপর",
+        "en": "Yes, on all of it"
+      },
+      {
+        "bn": "না",
+        "en": "No"
+      },
+      {
+        "bn": "হ্যাঁ, অর্ধেকের ওপর",
+        "en": "Yes, on half"
+      },
+      {
+        "bn": "কেবল সোনার ওপর",
+        "en": "Only on gold"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "বইয়ে বলা হয়েছে: উত্তরাধিকার সূত্রে পাওয়া অর্থের ওপর খুমস নেই।",
+    "explanationEn": "The book says there is no khums on inherited money.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-২৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 28"
+  },
+  {
+    "id": "q183",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিচের কোন ক্ষেত্রে অনুপস্থিত ব্যক্তির দোষ আলোচনা (গীবত) জায়েজ?",
+    "qEn": "In which case is discussing an absent person’s faults permitted?",
+    "options": [
+      {
+        "bn": "কোনো সাধারণ মুমিনের ব্যক্তিগত ত্রুটি",
+        "en": "A believer’s private flaw"
+      },
+      {
+        "bn": "বন্ধুর ভুল, তাকে অপমান করতে",
+        "en": "A friend’s mistake, to humiliate him"
+      },
+      {
+        "bn": "যেকোনো পরিচিতের পোশাক নিয়ে",
+        "en": "About anyone’s clothing"
+      },
+      {
+        "bn": "যে প্রকাশ্যে পাপাচার করে, তার সেই পাপ সম্পর্কে",
+        "en": "About one who sins openly, regarding that sin"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "বইয়ে তিনটি জায়েজ ক্ষেত্র: প্রকাশ্য পাপাচারীর পাপ, অত্যাচারিতের জুলুম প্রকাশ, বিদআতকারীর বিদআত।",
+    "explanationEn": "Three permitted cases: an open sinner’s sin, the oppressed disclosing the wrong done to him, and an innovator’s innovations.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩০, মসলা ১০০",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 30, masala 100"
+  },
+  {
+    "id": "q184",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নবী (সা.), কুরআন বা কা‘বার নামে কসম খেলে বইয়ের মতে তা কী?",
+    "qEn": "According to the book, what is an oath sworn by the Prophet (s), the Qur’an or the Ka‘ba?",
+    "options": [
+      {
+        "bn": "শরিয়তি কসম নয়; ভাঙলে কাফফারা নেই",
+        "en": "Not a legal oath; no kaffara if broken"
+      },
+      {
+        "bn": "শরিয়তি কসম; ভাঙলে কাফফারা ওয়াজিব",
+        "en": "A legal oath; kaffara if broken"
+      },
+      {
+        "bn": "হারাম, তওবা ওয়াজিব",
+        "en": "Haram, repentance required"
+      },
+      {
+        "bn": "কেবল জুমার দিনে বৈধ",
+        "en": "Valid only on Fridays"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "কসম-মানতের জন্য আল্লাহর নামে হওয়া শর্ত; নবী (সা.), কুরআন, কা‘বা বা ইমামদের নামের কসম শরিয়তি কসম নয়, তা আখলাকি বিষয়।",
+    "explanationEn": "An oath must be in Allah’s name; one by the Prophet, Qur’an, Ka‘ba or Imams is not a legal oath but an ethical matter.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৩, মসলা ১০৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 33, masala 105"
+  },
+  {
+    "id": "q185",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বইয়ের মতে বৈধ কসম ভাঙার কাফফারার একটি বিকল্প কোনটি?",
+    "qEn": "Which is one alternative of the kaffara for breaking a valid oath, per the book?",
+    "options": [
+      {
+        "bn": "ষাটজন দরিদ্রকে আহার করানো",
+        "en": "Feeding sixty poor people"
+      },
+      {
+        "bn": "একটি ছাগল কুরবানি করা",
+        "en": "Sacrificing a goat"
+      },
+      {
+        "bn": "দশজন হতদরিদ্রকে পেট ভরে আহার করানো",
+        "en": "Feeding ten destitute people to satiety"
+      },
+      {
+        "bn": "একশত রাকাত নফল নামাজ পড়া",
+        "en": "Praying a hundred rak‘ahs of nafila"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "কসমের কাফফারা: দশজন হতদরিদ্রকে আহার করানো, বা তাদের বস্ত্র দেওয়া; অক্ষম হলে পরপর তিনটি রোজা।",
+    "explanationEn": "Kaffara for an oath: feeding or clothing ten destitute people; if unable, three consecutive fasts.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৩",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 33"
+  },
+  {
+    "id": "q186",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "অতীতের কোনো ঘটনা নিয়ে মিথ্যা কসম করলে কী ওয়াজিব?",
+    "qEn": "What is obligatory if one swears falsely about a past event?",
+    "options": [
+      {
+        "bn": "কাফফারা ও তওবা উভয়",
+        "en": "Both kaffara and repentance"
+      },
+      {
+        "bn": "কেবল কাযা রোজা",
+        "en": "Only qaza fasts"
+      },
+      {
+        "bn": "তওবা; কাফফারা নেই",
+        "en": "Repentance; no kaffara"
+      },
+      {
+        "bn": "কিছুই নয়",
+        "en": "Nothing"
+      }
+    ],
+    "correct": 2,
+    "explanationBn": "অতীতের কাজ নিয়ে মিথ্যা শপথ গুনাহ, তওবা করতে হবে; তবে তার জন্য কাফফারা নেই।",
+    "explanationEn": "A false oath about a past event is a sin requiring repentance but has no kaffara.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৩, মসলা ১০৭",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 33, masala 107"
+  },
+  {
+    "id": "q187",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "নিচের কে মাহরামের অন্তর্ভুক্ত নন (তাই তার সাথে করমর্দন হারাম)?",
+    "qEn": "Who among the following is not mahram (so shaking hands is haram)?",
+    "options": [
+      {
+        "bn": "স্ত্রীর বোন (শ্যালিকা)",
+        "en": "A wife’s sister"
+      },
+      {
+        "bn": "খালা",
+        "en": "Maternal aunt"
+      },
+      {
+        "bn": "চাচা",
+        "en": "Paternal uncle"
+      },
+      {
+        "bn": "ভাইয়ের মেয়ে",
+        "en": "A brother’s daughter"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "স্ত্রীর বোন মাহরাম নয়, তাই তার সাথে করমর্দন হারাম; সে-ও বোনের স্বামী থেকে পর্দা করবে।",
+    "explanationEn": "A wife’s sister is not mahram, so shaking hands with her is haram; she must also observe hijab before her sister’s husband.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩২, মসলা ১০১",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 32, masala 101"
+  },
+  {
+    "id": "q188",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ঘোড়া, খচ্চর ও গাধার (পোষা) মাংস সম্পর্কে বইয়ের হুকুম কী?",
+    "qEn": "What is the book’s ruling on the meat of ordinary horses, mules and donkeys?",
+    "options": [
+      {
+        "bn": "মুস্তাহাব",
+        "en": "Recommended"
+      },
+      {
+        "bn": "ওয়াজিব",
+        "en": "Obligatory"
+      },
+      {
+        "bn": "সম্পূর্ণ হালাল ও সওয়াবের",
+        "en": "Fully lawful and rewarding"
+      },
+      {
+        "bn": "মাকরুহ",
+        "en": "Makruh"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "বইয়ে বন্য ঘোড়া, বন্য গরু ইত্যাদি হালাল বলা হয়েছে; সাধারণ ঘোড়া, খচ্চর ও গাধার মাংস মাকরুহ।",
+    "explanationEn": "The book calls wild horses, wild cattle etc. lawful; ordinary horses, mules and donkeys are makruh.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 34"
+  },
+  {
+    "id": "q189",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "বইয়ের নিয়মে ওড়ার সময় কোন ধরনের পাখির মাংস হালাল?",
+    "qEn": "By the book’s rule, which birds are lawful according to their flight?",
+    "options": [
+      {
+        "bn": "যে বেশিরভাগ সময় পাখা স্থির রাখে (যেমন চিল)",
+        "en": "Those that keep wings mostly still (e.g. kite)"
+      },
+      {
+        "bn": "যে নিয়মিত পাখা ঝাপটায় (যেমন পায়রা)",
+        "en": "Those that flap their wings regularly (e.g. pigeon)"
+      },
+      {
+        "bn": "সব শিকারি পাখি",
+        "en": "All birds of prey"
+      },
+      {
+        "bn": "বাদুড়",
+        "en": "Bats"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "পাখা নিয়মিত ঝাপটানো পাখি (পায়রা) হালাল; পাখা প্রায় স্থির রাখা পাখি (চিল, শকুন), বাদুড়, ময়ূর ও শিকারি পাখি হারাম।",
+    "explanationEn": "Birds that flap regularly (pigeon) are lawful; those that keep their wings mostly still (kite, vulture), bats, peacocks and birds of prey are haram.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৪, মসলা ১০৮",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 34, masala 108"
+  },
+  {
+    "id": "q190",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "ভেড়া-ছাগলের কোন অংশ খাওয়া হারাম?",
+    "qEn": "Which part of sheep and goats is haram to eat?",
+    "options": [
+      {
+        "bn": "কলিজা",
+        "en": "The liver"
+      },
+      {
+        "bn": "অণ্ডকোষ ও পিলে",
+        "en": "The testicles and spleen"
+      },
+      {
+        "bn": "জিহ্বা",
+        "en": "The tongue"
+      },
+      {
+        "bn": "রান",
+        "en": "The thigh"
+      }
+    ],
+    "correct": 1,
+    "explanationBn": "বইয়ে ভেড়া-ছাগলের অণ্ডকোষ ও পিলে খাওয়া হারাম এবং মেরুদণ্ডের মজ্জা থেকে বিরত থাকা আবশ্যক সাবধানতা।",
+    "explanationEn": "The book states the testicles and spleen of sheep and goats are haram, and avoiding spinal marrow is a precaution.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৪, মসলা ১০৯",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 34, masala 109"
+  },
+  {
+    "id": "q191",
+    "category": "fiqh",
+    "difficulty": "easy",
+    "qBn": "অমুসলিম ব্যক্তি জীবিত মাছ পানি থেকে তুললে সে মাছ কি খাওয়া জায়েজ?",
+    "qEn": "Is fish taken alive from the water by a non-Muslim lawful to eat?",
+    "options": [
+      {
+        "bn": "না, হারাম",
+        "en": "No, it is haram"
+      },
+      {
+        "bn": "কেবল জবাই করলে",
+        "en": "Only if slaughtered"
+      },
+      {
+        "bn": "কেবল মুসলিম দেখলে",
+        "en": "Only if a Muslim watched"
+      },
+      {
+        "bn": "হ্যাঁ, হালাল",
+        "en": "Yes, it is halal"
+      }
+    ],
+    "correct": 3,
+    "explanationBn": "মাছকে পানি থেকে জীবিত বের করাই তার তাযকিয়া; শিকারী মুসলমান হওয়া আবশ্যক নয়।",
+    "explanationEn": "Taking the fish alive from the water is its tadhkiya; the fisher need not be Muslim.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৫, মসলা ১১৪",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 35, masala 114"
+  },
+  {
+    "id": "q192",
+    "category": "fiqh",
+    "difficulty": "medium",
+    "qBn": "স্থলচর প্রাণী জবাইয়ে বইয়ের মতে কয়টি মূল শিরা কাটতে হয়?",
+    "qEn": "How many main vessels must be cut in slaughtering a land animal, per the book?",
+    "options": [
+      {
+        "bn": "চারটি",
+        "en": "Four"
+      },
+      {
+        "bn": "দুটি",
+        "en": "Two"
+      },
+      {
+        "bn": "তিনটি",
+        "en": "Three"
+      },
+      {
+        "bn": "পাঁচটি",
+        "en": "Five"
+      }
+    ],
+    "correct": 0,
+    "explanationBn": "খাদ্যনালী, শ্বাসনালী এবং এই দুটির দুই পাশের দুটি শিরা — মোট চারটি।",
+    "explanationEn": "The food pipe, the windpipe and the two vessels on either side of them — four in all.",
+    "sourceBn": "“যুবকদের ফেকাহগত পাঠ” (সৈয়দ রিয়াযুল হাকীম; প্রয়াত আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী — মারজাভেদে ভিন্ন হতে পারে), পাঠ-৩৫",
+    "sourceEn": "“Youth’s Fiqh Lessons” (Sayyid Riyadh al-Hakim; per the late Ayatollah Sa‘id al-Hakim — may differ between maraji‘), Lesson 35"
   }
 ]

@@ -1006,5 +1006,141 @@
     "questionEn": "What does \"absolute authority\" mean now that no infallible leader exists?",
     "answerBn": "মুজতাহিদের \"নিরঙ্কুশ কর্তৃত্ব\" মানে — ইসলাম চূড়ান্ত ও কিয়ামত পর্যন্ত স্থায়ী ধর্ম এবং এটি সমাজ পরিচালনা ও প্রশাসনের ধর্ম; তাই ইসলামি সমাজের সব স্তরে একজন অভিভাবক, শাসক ও নেতা থাকা আবশ্যক, যিনি ইসলাম ও মুসলমানদের শত্রুদের থেকে সমাজকে রক্ষা করবেন, ন্যায়বিচার প্রতিষ্ঠা করবেন, শক্তিশালীকে দুর্বলের ওপর অত্যাচার করতে দেবেন না এবং সাংস্কৃতিক-রাজনৈতিক-সামাজিক উন্নয়নের উপায় সংগ্রহ করবেন। বাস্তবায়নের স্তরে এসব লক্ষ্য কখনো কারও ইচ্ছা-স্বাধীনতার সাথে সংঘাতে পড়লে ফিকহ অনুযায়ী প্রয়োজনীয় ব্যবস্থা ও আদেশ জারি করা নেতার ওপর ওয়াজিব। (সূত্র: Practical Laws of Islam, প্রশ্ন ৬৩ — সংক্ষিপ্তসার)",
     "answerEn": "The \"absolute authority\" of the qualified mujtahid means Islam, the final heavenly religion lasting till the Day of Resurrection, is a religion of governance and administration of social affairs; so the Islamic society at all levels needs a guardian, ruler and leader to defend it against enemies, preserve its social system, establish justice, prevent the strong from victimizing the weak and attain cultural, political and social development. When such goals conflict with the tendencies or liberty of some individuals, it is obligatory for the leader to take necessary measures and issue orders in accordance with Islamic jurisprudence. (Source: Practical Laws of Islam, q.63 — summary)"
+  },
+  {
+    "id": "q152",
+    "category": "aqidah",
+    "questionBn": "উসূলে দ্বীন (দ্বীনের মৌলিক বিষয়) কী এবং এগুলোকে ‘উসূল’ কেন বলা হয়?",
+    "questionEn": "What are the usul al-din (fundamentals of religion), and why are they called ‘usul’?",
+    "answerBn": "যে বিষয়গুলোর প্রতি প্রত্যেক মানুষের ঈমান ও বিশ্বাস থাকা আবশ্যক, সেগুলোকে উসূলে দ্বীন বলা হয়। এগুলো পাঁচটি: (১) তাওহিদ, (২) আদল, (৩) নবুওয়াত, (৪) ইমামত ও (৫) কিয়ামত। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-১)",
+    "answerEn": "The matters in which every person must have faith and belief are called usul al-din. They are five: (1) tawhid, (2) ‘adl, (3) nubuwwa, (4) imama and (5) qiyama. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 1)"
+  },
+  {
+    "id": "q153",
+    "category": "aqidah",
+    "questionBn": "ফুরুয়ে দ্বীন (দ্বীনের শাখা) কী এবং এর দশটি গুরুত্বপূর্ণ বিষয় কী কী?",
+    "questionEn": "What are the furu‘ al-din (branches of religion) and which ten are the most important?",
+    "answerBn": "ফুরুয়ে দ্বীন হলো সেই দ্বীনি বিধান, যা পালন করা প্রত্যেক মুসলমানের অবশ্য কর্তব্য। দশটি গুরুত্বপূর্ণ: (১) নামাজ, (২) রোজা, (৩) হজ, (৪) খুমস, (৫) যাকাত, (৬) জিহাদ, (৭) সৎকাজের আদেশ, (৮) অসৎকাজ থেকে বিরত রাখা (নিষেধ), (৯) তাওয়াল্লা (আল্লাহ ও রাসূলকে, তারপর ইমামগণকে, তারপর মুমিনদের মুমিন হিসেবে ভালোবাসা) এবং (১০) তাবাররা (আল্লাহর শত্রুদের থেকে দূরে থাকা, চাই তারা কাফির হোক বা অত্যাচারী-অবিচারক, আর যারা সত্যের পথ থেকে বিচ্যুত হয়েছে তাদের থেকেও)। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২)",
+    "answerEn": "Furu‘ al-din are the religious rulings every Muslim must observe. Ten are most important: (1) prayer, (2) fasting, (3) hajj, (4) khums, (5) zakat, (6) jihad, (7) enjoining good, (8) forbidding evil, (9) tawalla (loving Allah and His Messenger, then the Imams, then the believers as believers) and (10) tabarra (staying away from Allah’s enemies, whether disbelievers, oppressors or wrongdoers, and from those who deviated from the truth). (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 2)"
+  },
+  {
+    "id": "q154",
+    "category": "aqidah",
+    "questionBn": "পয়গম্বর (নবী-রাসূল) কাকে বলে? প্রথম ও শেষ পয়গম্বর কে? মুসলমান কাকে বলে?",
+    "questionEn": "Who is a prophet (messenger)? Who was the first and last prophet, and who is a Muslim?",
+    "answerBn": "আল্লাহ মানুষকে কল্যাণের পথ দেখাতে এবং অসৎকাজ থেকে বিরত রাখতে কিছু সৎকর্মশীল ও পরিমার্জিত মানুষকে নির্বাচিত করেছেন, যাতে তাঁরা খোদার শিক্ষা মানুষের কাছে পৌঁছে দেন — এঁদের পয়গম্বর বা রাসূল বলা হয়। তাঁদের সংখ্যা অনেক; প্রথম পয়গম্বর হযরত আদম (আ.), এবং নূহ, ইবরাহিম, মূসা ও ঈসা (আ.)-ও তাঁদের অন্তর্ভুক্ত। শেষ পয়গম্বর হযরত মুহাম্মাদ ইবনে আব্দুল্লাহ (সা.), যাঁকে আল্লাহ ইসলামসহ প্রেরণ করেছেন। যে তাঁর দ্বীন মেনে তাঁর অনুসারী হয়, তাকে মুসলমান বলা হয়। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-১)",
+    "answerEn": "Allah chose some righteous and refined people to show humanity the path of goodness and keep them from evil, so they would convey His teachings — they are called prophets or messengers. They are many; the first was Adam (a), and Nuh, Ibrahim, Musa and Isa (a) are among them. The last is Muhammad ibn ‘Abd Allah (s), whom Allah sent with the religion of Islam. One who accepts his religion and follows him is called a Muslim. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 1)"
+  },
+  {
+    "id": "q155",
+    "category": "aqidah",
+    "questionBn": "বারো ইমামের নাম ও সমাধিস্থল কী?",
+    "questionEn": "What are the names and burial places of the twelve Imams?",
+    "answerBn": "(১) ইমাম আলী (আ.) — নাজাফ, ইরাক। (২) ইমাম হাসান (আ.) — মদিনা, সৌদি আরব। (৩) ইমাম হুসাইন (আ.) — কারবালা, ইরাক। (৪) ইমাম আলী ইবনে হুসাইন যয়নুল আবেদিন (আ.) — মদিনা। (৫) ইমাম মুহাম্মাদ বাকের (আ.) — মদিনা। (৬) ইমাম জাফর সাদিক (আ.) — মদিনা। (৭) ইমাম মূসা কাযিম (আ.) — কাযিমাইন, ইরাক। (৮) ইমাম আলী রেযা (আ.) — মাশহাদ, ইরান। (৯) ইমাম মুহাম্মাদ তাকী (জাওয়াদ) (আ.) — কাযিমাইন, ইরাক। (১০) ইমাম আলী নাকী (আ.) — সামারা, ইরাক। (১১) ইমাম হাসান আসকারী (আ.) — সামারা, ইরাক। (১২) ইমাম মুহাম্মাদ মাহদী (আ.) — বর্তমান যুগের ইমাম, যিনি এখন জীবিত কিন্তু দৃষ্টির অন্তরালে আছেন এবং আল্লাহর ইচ্ছায় আবির্ভূত হয়ে পৃথিবীতে ন্যায় প্রতিষ্ঠা করবেন। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-১ (বইয়ের ছাপায় ৯ নম্বর ইমামের লাইনটি বাদ পড়েছে; এখানে তা যোগ করা হয়েছে))",
+    "answerEn": "(1) Imam Ali (a) — Najaf, Iraq. (2) Imam Hasan (a) — Medina, Saudi Arabia. (3) Imam Husayn (a) — Karbala, Iraq. (4) Imam Ali ibn al-Husayn Zayn al-‘Abidin (a) — Medina. (5) Imam Muhammad al-Baqir (a) — Medina. (6) Imam Ja‘far al-Sadiq (a) — Medina. (7) Imam Musa al-Kazim (a) — Kazimayn, Iraq. (8) Imam Ali al-Rida (a) — Mashhad, Iran. (9) Imam Muhammad al-Taqi (al-Jawad) (a) — Kazimayn, Iraq. (10) Imam Ali al-Naqi (a) — Samarra, Iraq. (11) Imam Hasan al-‘Askari (a) — Samarra, Iraq. (12) Imam Muhammad al-Mahdi (a) — the Imam of the present age, alive but hidden from sight, who will appear by Allah’s will and establish justice on earth. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 1 (the printed list omits entry no. 9; it is supplied here))"
+  },
+  {
+    "id": "q156",
+    "category": "aqidah",
+    "questionBn": "‘শিয়া ইছনা আশারী’ কাকে বলে? আমরা নিজেদের আহলে বায়তের শিয়া বলি কেন?",
+    "questionEn": "Who is called ‘Shia Ithna ‘Ashari’, and why do we call ourselves followers (Shia) of Ahl al-Bayt?",
+    "answerBn": "যে কেউ এই বারজন ইমামের প্রতি বিশ্বাস স্থাপন করে তাকে শিয়া ইছনা আশারী বা বারো ইমামের অনুসারী বলা হয়। আমরা আহলে বায়তের শিয়া বা অনুসারী, কেননা আমরা তাঁদের ইমামতে বিশ্বাস স্থাপন করি। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-১)",
+    "answerEn": "Whoever believes in these twelve Imams is called Shia Ithna ‘Ashari, a follower of the twelve Imams. We are Shia (followers) of the Ahl al-Bayt because we believe in their imama. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 1)"
+  },
+  {
+    "id": "q157",
+    "category": "aqidah",
+    "questionBn": "তাওয়াল্লা ও তাবাররা বলতে কী বোঝায়? একটি উদাহরণ দিন।",
+    "questionEn": "What do tawalla and tabarra mean? Give an example.",
+    "answerBn": "তাওয়াল্লা হলো সহার্দ্যতা বা ভালোবাসা: আল্লাহ ও তাঁর রাসূলকে ভালোবাসা, তারপর ইমামগণকে, তারপর মুমিনদের মুমিন হিসেবে ভালোবাসা। তাবাররা হলো দূরত্ব বজায় রাখা বা ঘৃণা করা: আল্লাহর শত্রুদের থেকে, চাই তারা কাফির হোক বা অত্যাচারী, অনাচারী ও অবিচারক। বইয়ের প্রশ্নমালার উদাহরণ: ইমাম হুসাইন (আ.)-কে ভালোবাসা তাওয়াল্লা, আর ইয়াযিদ ইবনে মুয়াবিয়াকে ঘৃণা করা তাবাররা। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২ ও প্রশ্নমালা)",
+    "answerEn": "Tawalla is loving closeness: loving Allah and His Messenger, then the Imams, then the believers as believers. Tabarra is distancing and disassociation: from Allah’s enemies, whether disbelievers or oppressors, wrongdoers and unjust people. The book’s exercise example: loving Imam Husayn (a) is tawalla, and detesting Yazid ibn Mu‘awiya is tabarra. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 2 and its exercises)"
+  },
+  {
+    "id": "q158",
+    "category": "fiqh",
+    "questionBn": "ছেলেদের শরিয়তি সাবালকতার (বালেগ হওয়ার) নিদর্শন কী কী?",
+    "questionEn": "What are the signs of legal puberty (bulugh) for boys?",
+    "answerBn": "তিনটি নিদর্শন: (১) চান্দ্র মাস অনুযায়ী পনেরো বছর পূর্ণ হওয়া (যা সৌর হিসাবে চৌদ্দ বছর সাড়ে ছয় মাস); (২) ঘুমন্ত বা জাগ্রত অবস্থায় বীর্যপাত; (৩) নাভির নিচে বা মুখে শক্ত চুল ওঠা। যেকোনো একটি প্রকাশ পেলেই সাবালক ধরা হয়, তিনটি একসাথে আবশ্যক নয়। সাবালক হয়েছে কিনা সন্দেহ হলে কিশোর পরিবারের বড়দের (পিতা, ভাই) কাছে নিজের নিদর্শন জানিয়ে বিস্তারিত জেনে নিতে পারে। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-৩ — আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী; মারজাভেদে ভিন্ন হতে পারে।)",
+    "answerEn": "Three signs: (1) completing fifteen lunar years (14 solar years and about 6½ months); (2) emission of semen, asleep or awake; (3) growth of coarse hair below the navel or on the face. Any one suffices; all three are not required. If in doubt, the boy may describe his signs to his elders, such as his father or brother, and learn the details. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 3 — per the fatwa of Ayatollah Sa‘id al-Hakim; may differ between maraji‘.)"
+  },
+  {
+    "id": "q159",
+    "category": "fiqh",
+    "questionBn": "মেয়েদের শরিয়তি সাবালকতার (বালেগ হওয়ার) নিদর্শন কী কী?",
+    "questionEn": "What are the signs of legal puberty (bulugh) for girls?",
+    "answerBn": "তিনটি নিদর্শন: (১) চান্দ্র মাস অনুযায়ী নয় বছর পূর্ণ হওয়া (যা সৌর হিসাবে আট বছর নয় মাস কুড়ি দিন); (২) ঘুমন্ত বা জাগ্রত অবস্থায় বীর্যপাত; (৩) ঋতুস্রাব (হায়েজ) দেখা দেওয়া। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-৩ — আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী; মারজাভেদে ভিন্ন হতে পারে।)",
+    "answerEn": "Three signs: (1) completing nine lunar years (8 solar years, 9 months and 20 days); (2) emission of semen, asleep or awake; (3) the onset of menstruation. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 3 — per the fatwa of Ayatollah Sa‘id al-Hakim; may differ between maraji‘.)"
+  },
+  {
+    "id": "q160",
+    "category": "fiqh",
+    "questionBn": "শরিয়ত অনুযায়ী সাবালক হওয়ার পর কিশোর-কিশোরীদের কী করা উচিত?",
+    "questionEn": "What should boys and girls do after reaching legal puberty?",
+    "answerBn": "তখন তাদের শৈশব-কৈশোর শেষ হয়, তাই শরিয়তি বিধান পালন করা উচিত: ওয়াজিব পালন এবং হারাম বর্জন। এখন থেকে আল্লাহ তাদের সব কাজের হিসাব নেবেন, আর আনুগত্য করলে কিয়ামতে অগণিত সওয়াব দেবেন। কিছু মুস্তাহাব কাজও করা উচিত — অসহায় ও অভিভাবকহীনদের সাহায্য, মসজিদে যাওয়া, নবী ও ইমামদের কবর জিয়ারত, দোয়া, কুরআন তিলাওয়াত ও সুন্নত নামাজ। না জানলে অন্যদের জিজ্ঞাসা করা উচিত, যাতে সওয়াব হাতছাড়া না হয়। প্রতিটি কাজে প্রবেশের আগে আল্লাহর ওপর ভরসা করে তাঁর সাহায্য চাইতে হবে। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-৩, মসলা ১ — আয়াতুল্লাহ সাঈদ হাকীমের ফতোয়া অনুযায়ী; মারজাভেদে ভিন্ন হতে পারে।)",
+    "answerEn": "Their childhood and youth ends, so they should observe the Shari‘a: perform the obligatory and avoid the forbidden. From then on Allah will take account of all their deeds and reward obedience with countless rewards on the Day of Resurrection. They should also do recommended acts — helping the helpless and orphaned, going to the mosque, visiting the graves of prophets and Imams, supplication, Qur’an recitation and sunnah prayers. If they do not know, they should ask so the reward is not lost. Before every undertaking they should trust in Allah and seek His help. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 3, masala 1 — per the fatwa of Ayatollah Sa‘id al-Hakim; may differ between maraji‘.)"
+  },
+  {
+    "id": "q161",
+    "category": "general",
+    "questionBn": "ধৈর্য (সবর) কত প্রকার? প্রত্যেকটির উদাহরণ দিন।",
+    "questionEn": "How many kinds of patience (sabr) are there? Give an example of each.",
+    "answerBn": "বইয়ে নবী (সা.)-এর একটি হাদিসের ভিত্তিতে সবর তিন প্রকার: (১) বিপদে সবর — অসুস্থতা, কারাবাস, অসহায়ত্ব ও দারিদ্র্যে ধৈর্য ধরা এবং মুখে কোনো অসঙ্গত কথা উচ্চারণ না করা; (২) আনুগত্যে সবর — যেমন রমজানে পিপাসা সহ্য করে রোজা পূর্ণ করা, বা ইসলামি যোদ্ধার যুদ্ধের কষ্ট সহ্য করা; (৩) গুনাহ ও খোদাদ্রোহিতায় সবর — যেমন কারও কিছুর প্রয়োজন থাকা সত্ত্বেও চুরি হারাম জেনে চুরি না করা। ইমাম জাফর সাদিক (আ.) বর্ণনা করেছেন, কিয়ামতে একদল মানুষ জান্নাতের কাছে পৌঁছালে বলবে, “আমরা আল্লাহর আনুগত্যে ও গুনাহ না করার ক্ষেত্রে সবর করেছি”, তখন আল্লাহ বলবেন, এরা সত্য বলেছে, এদের জান্নাতে প্রবেশ করাও। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৩ নং — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "Based on a hadith of the Prophet (s), the book gives three kinds of sabr: (1) patience in affliction — in illness, imprisonment, helplessness and poverty, without uttering improper words; (2) patience in obedience — e.g. a fasting person enduring thirst in Ramadan, or a Muslim fighter enduring the hardship of war; (3) patience against disobedience and sin — e.g. not stealing despite need because stealing is haram. Imam Ja‘far al-Sadiq (a) narrated that on the Day of Resurrection a group reaching Paradise will say “We were patient in obedience and in not sinning,” and Allah will say they speak truly and order them admitted. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 3 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q162",
+    "category": "general",
+    "questionBn": "ধৈর্য ধরা মানে কি বিপদ-অসুস্থতা দূর করার চেষ্টা না করা?",
+    "questionEn": "Does patience mean not trying to remove hardship or illness?",
+    "answerBn": "না। বইয়ের ভাষ্য: সবরের অর্থ এটা নয় যে মানুষ দুঃখ-কষ্ট, অসুখ ও কাঠিন্য দূর করার চেষ্টা করবে না; বরং বিষয়টি উল্টো। অসুস্থতায় আবশ্যকভাবে চিকিৎসকের কাছে যেতে হবে। মুক্তি না পেলে বা দেরি হলে তখন ধৈর্যের প্রদর্শন করবে, চঞ্চলতা ও অধৈর্য দেখাবে না। দরিদ্র ব্যক্তি যুক্তিসঙ্গত ও শরিয়তসম্মত পন্থায় নিজেকে দারিদ্র্য থেকে মুক্ত করবে; চেষ্টা ফলপ্রসূ না হলে অসঙ্গত কথা ও অভিযোগ-নালিশ করবে না এবং মুসলমানের জন্য শোভা পায় না এমন কাজ করবে না। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৩(ক) — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "No. The book says sabr does not mean not trying to remove suffering, illness or hardship — it is the opposite. In illness one must go to a physician; if relief does not come or is delayed, one then shows patience and not restlessness. A poor person must free himself from poverty by reasonable and lawful means; if the effort does not succeed, he must not use improper words or complain, nor do what does not befit a Muslim. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 3(a) — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q163",
+    "category": "general",
+    "questionBn": "সৎকাজের আদেশ ও অসৎকাজে নিষেধ ছেড়ে দিলে কী পরিণতি হয়?",
+    "questionEn": "What are the consequences of abandoning enjoining good and forbidding evil?",
+    "answerBn": "বইয়ে এ দুটিকে ইসলামের ওয়াজিব বিধান বলা হয়েছে, যার ওপর বিশেষ গুরুত্ব দেওয়া হয়। কুরআনে বলা হয়েছে, তোমরা সেই লোকদের অন্তর্ভুক্ত হও যারা কল্যাণের দিকে আহ্বান করে, সৎকাজের আদেশ দেয় ও অসৎ থেকে নিষেধ করে; তারাই সফল। হাদিসে এসেছে, এ দুটি ত্যাগ করলে দুষ্ট ও অসৎ লোকেরা তোমাদের ওপর শাসন করবে এবং তোমাদের দোয়া কবুল হবে না। যে ওয়াজিব পালনে অলসতা করে তাকে তা পালনে আদেশ ও উৎসাহ দেওয়া এবং গুনাহ করলে নিষেধ করা ওয়াজিব। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯ — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "The book calls both obligatory rulings of Islam, given special emphasis. The Qur’an says to be among those who call to good, enjoin right and forbid wrong; they are the successful. A hadith says if you abandon them, evil and wicked people will rule over you and your supplications will not be accepted. It is obligatory to command and encourage one who is lazy about obligations, and to forbid one who commits sin. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q164",
+    "category": "general",
+    "questionBn": "আল্লাহর ওপর ভরসা (তাওয়াক্কুল) কী এবং এর ফল কী?",
+    "questionEn": "What is trust in Allah (tawakkul) and what is its result?",
+    "answerBn": "বইয়ে সৎকর্মের প্রথম বিষয় হিসেবে আল্লাহর প্রতি ভরসা ও তাঁর কাছে সাহায্য প্রার্থনা উল্লেখ আছে। কুরআনের বাণী: যে আল্লাহর ওপর ভরসা করে, আল্লাহ তার জন্য যথেষ্ট। বইয়ের শিক্ষা অনুযায়ী প্রতিটি কাজে প্রবেশের আগে আল্লাহর ওপর ভরসা করে তাঁর সাহায্য চাইতে হবে; তিনিই সর্বোত্তম অভিভাবক ও সাহায্যকারী। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ১ নং ও পাঠ-৩ — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "The book lists trust in Allah and seeking His help as the first of the good deeds. The Qur’anic statement: whoever relies on Allah, Allah suffices him. According to the book one should rely on Allah and seek His help before every undertaking; He is the best guardian and helper. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 1 and Lesson 3 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q165",
+    "category": "general",
+    "questionBn": "সচ্চরিত্র বা সদাচরণ বলতে কী বোঝায়? নবী (সা.) এ বিষয়ে কী বলেছেন?",
+    "questionEn": "What is good character, and what did the Prophet (s) say about it?",
+    "answerBn": "বইয়ের ভাষ্য: মুসলমানের আচার-আচরণ নিজের পরিবার ও অন্যদের সাথে সুসঙ্গত ও সুন্দর হওয়া উচিত। কাউকে অসম্মান করা বা কষ্ট দেওয়া চলবে না; বড়দের সাথে সম্মান ও ছোটদের সাথে স্নেহপূর্ণ আচরণ করতে হবে; তীক্ষ্ণতা ও উদ্ধত্য থেকে বিরত থাকতে হবে; কণ্ঠস্বর উঁচু করা ও প্রতিবেশীকে কষ্ট দেওয়া থেকে বিরত থাকতে হবে। নবী (সা.) বলেছেন, সদ্ব্যবহারের অভ্যাস অত্যাবশ্যক, কেননা তা মানুষকে জান্নাতে নিয়ে যায়; আর অসচ্চরিত্রের অধিকারীরা জাহান্নামে যাবে। তিনি আরও বলেছেন, কিয়ামতে আমার সবচেয়ে কাছে থাকবে তারা, যারা উজ্জ্বল চরিত্রের ও নিজ পরিবারের জন্য উত্তম। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৪ নং — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "The book says a Muslim’s conduct toward his family and others must be fitting and good. One must not insult or hurt anyone; show respect to elders and affection to the young; avoid harshness and arrogance, raising the voice and harming the neighbour. The Prophet (s) said good conduct is essential, for it leads to Paradise, while the ill-mannered go to Hell. He also said those nearest to him on the Day of Resurrection will be of bright character and best to their families. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 4 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q166",
+    "category": "general",
+    "questionBn": "দরিদ্র, অনাথ ও অভাবীদের সাহায্য করা সম্পর্কে বইয়ে কী হাদিস উদ্ধৃত আছে?",
+    "questionEn": "What hadiths does the book quote about helping the poor, orphans and the needy?",
+    "answerBn": "বইয়ে বলা হয়েছে দরিদ্র, মুমিন, অনাথ, দুঃস্থ ও ফকিরদের সাহায্য করা খুবই দরকার, যাতে আল্লাহ আমাদের প্রতি অনুগ্রহ করেন। নবী (সা.) আলী (আ.)-কে বলেছেন, যে একজন অনাথকে আর্থিক সাহায্য করবে ও তার প্রয়োজন পূরণ করবে, তার জন্য জান্নাত অবধারিত। ইমাম মুহাম্মাদ বাকের (আ.) বলেছেন, অনাথকে আশ্রয় দেওয়া, দুর্বল ও বয়োবৃদ্ধদের প্রতি দয়া করা, পিতা-মাতার সমব্যথী হওয়া ও তাঁদের জন্য ব্যয় করা এবং ক্রীতদাস ও পরিচারকদের সাথে সদ্ব্যবহার — এই চারটি অভ্যাস যার মধ্যে থাকে, আল্লাহ জান্নাতে তার জন্য একটি গৃহ নির্মাণ করেন। নবী (সা.) আরও বলেছেন, মুমিনরা পরস্পর ভাই, তারা একে অন্যের প্রয়োজন পূরণ করে; আমিও কিয়ামতে তাদের প্রয়োজন পূরণ করব। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৫ নং — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "The book says helping the poor, believers, orphans, the needy and the destitute is much needed so Allah is gracious to us. The Prophet (s) told Ali (a) that whoever financially supports an orphan and fulfils his needs, Paradise is certain for him. Imam Muhammad al-Baqir (a) said whoever has these four habits — sheltering the orphan, being kind to the weak and elderly, sympathising with and spending on parents, and treating slaves and servants well — Allah builds him a house in Paradise. The Prophet (s) also said believers are brothers who fulfil one another’s needs; and I will fulfil theirs on the Day of Resurrection. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 5 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q167",
+    "category": "general",
+    "questionBn": "পিতা-মাতার সম্মান ও আনুগত্য সম্পর্কে ইসলামের শিক্ষা কী?",
+    "questionEn": "What does Islam teach about honouring and obeying parents?",
+    "answerBn": "বইয়ে এটিকে একটি সৎকর্ম ও একান্ত কর্তব্য বলা হয়েছে। তাঁদের সম্মান করা, কথা মান্য করা ও সদ্ব্যবহার করা ওয়াজিব, আর কখনো তাঁদের অবাধ্য হওয়া বা কথা অমান্য করা যাবে না। কুরআনের নির্দেশ: তাঁদের জন্য ‘উফ’ শব্দও ব্যবহার করো না, তাঁদের ধমক দিও না, বিনয়ের সাথে নরম স্বরে কথা বলো। হাদিসে এসেছে, জান্নাত মায়েদের পদতলে। আমরা পিতা-মাতার সাথে সদ্ব্যবহার করলে এবং তাঁরা আমাদের প্রতি সন্তুষ্ট থাকলে ইনশাআল্লাহ জান্নাতের হকদার হতে পারি। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৬ নং — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "The book calls it a good deed and a duty: honouring them, obeying them and treating them well are obligatory, and one must never disobey them. The Qur’an commands: do not say even “uff” to them, do not rebuke them, and speak softly and humbly. A hadith says Paradise lies at the feet of mothers. If we treat our parents well and they are pleased with us, we may, Allah willing, be entitled to Paradise. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 6 — verify the original sources of the hadiths the book quotes.)"
+  },
+  {
+    "id": "q168",
+    "category": "general",
+    "questionBn": "ইসলামে পবিত্রতা ও পরিচ্ছন্নতার গুরুত্ব কী? এ বিষয়ে বইয়ে কী হাদিস আছে?",
+    "questionEn": "What is the importance of purity and cleanliness in Islam, and what hadiths does the book cite?",
+    "answerBn": "ইসলাম সব ধরনের পরিচ্ছন্নতার ওপর বিশেষ গুরুত্ব দিয়েছে এবং সব ধরনের নোংরামি নিষিদ্ধ করেছে। নবী (সা.) বলেছেন, যথাসম্ভব পরিষ্কার-পরিচ্ছন্ন থেকো, কেননা ইসলাম পবিত্রতার ওপর দাঁড়িয়ে আছে; আর পরিচ্ছন্ন ও পবিত্র মানুষই কেবল জান্নাতে যাবে। তিনি আরও বলেছেন, অপরিচ্ছন্ন মানুষ অসৎ বান্দা। ইমাম আলী (আ.) বলেছেন, পরিষ্কার পোশাক শোক ও দুঃখ দূর করে, আর বাসস্থানকে মাকড়সার জালমুক্ত রাখো, কেননা তা দীনতা ও দরিদ্রতার কারণ। ইমাম মুহাম্মাদ বাকের (আ.) বলেছেন, ঘরে ঝাড়ু দিয়ে দরিদ্রতা দূর করো। বইটি আক্ষেপ করেছে, বহু মুসলমান বাসস্থান, রাস্তাঘাট ও গ্রাম-শহরে আবর্জনা ছড়িয়ে রাখে, যা অভাব, রোগজীবাণু ও ইসলামের ভাবমূর্তিতে কলঙ্ক ডেকে আনে। (সূত্র: সৈয়দ রিয়াযুল হাকীম, “যুবকদের ফেকাহগত পাঠ”, পাঠ-২৯, ৭ নং — বইয়ে উদ্ধৃত হাদিসের মূল উৎস আলাদাভাবে যাচাই করে নিন।)",
+    "answerEn": "Islam places special emphasis on all kinds of cleanliness and prohibits all filth. The Prophet (s) said: keep as clean as you can, for Islam stands on purity, and only a clean and pure person will enter Paradise; and that an unclean person is a bad servant. Imam Ali (a) said clean clothes remove grief and sorrow, and keep your home free of cobwebs, as they cause lowliness and poverty. Imam al-Baqir (a) said sweep the house to remove poverty. The book laments that many Muslims scatter rubbish in homes, streets, villages and cities, which invites poverty, disease and a stain on the image of Islam. (Source: Sayyid Riyadh al-Hakim, “Youth’s Fiqh Lessons”, Lesson 29, no. 7 — verify the original sources of the hadiths the book quotes.)"
   }
 ]
